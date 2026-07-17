@@ -1,0 +1,6 @@
+
+============================================================
+Automation tail started.
+Generated object count: 250
+Saving project before analysis.
+Starting HFSS analysis.
