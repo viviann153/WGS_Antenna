@@ -34,6 +34,8 @@ This file expects ansys_config.py to be in the same folder.
 
 from __future__ import annotations
 
+from shapely.geometry import box, Polygon, MultiPolygon
+from shapely.ops import unary_union
 import os
 import re
 import subprocess
@@ -351,6 +353,120 @@ def iter_wgs_metal_cells(particle: Any) -> Iterable[Tuple[int, int, str, List[Po
             if is_metal:
                 yield i, j, str(side), wgs_cell_corners_3d(particle, i, j)
 
+def _local_cell_index(particle, i, j, side):
+    A = int(particle.A)
+    B = int(particle.B)
+    C = int(particle.C)
+
+    if side == "NC":
+        return i, j
+
+    if side == "FC":
+        return i - (B + C), j
+
+    if side == "TF":
+        return i - B, j
+
+    if side == "BF":
+        return i - B, j - (A + B)
+
+    if side == "LS":
+        return i - B, j - A
+
+    if side == "RS":
+        return i - B, j - (2 * A + B)
+
+    raise ValueError(f"Unknown side: {side}")
+
+
+def _face_vertex_to_3d(particle, side, x, y):
+    a = float(particle.a)
+    b = float(particle.b)
+    c = float(particle.c)
+
+    A = int(particle.A)
+    B = int(particle.B)
+    C = int(particle.C)
+
+    da = a / A
+    db = b / B
+    dc = c / C
+
+    if side == "NC":
+        return (c / 2.0, a / 2.0 - da * x, -b / 2.0 + db * y)
+
+    if side == "FC":
+        return (-c / 2.0, a / 2.0 - da * x, b / 2.0 - db * y)
+
+    if side == "TF":
+        return (c / 2.0 - dc * y, a / 2.0 - da * x, b / 2.0)
+
+    if side == "BF":
+        return (c / 2.0 - dc * y, -a / 2.0 + da * x, -b / 2.0)
+
+    if side == "LS":
+        return (c / 2.0 - dc * y, -a / 2.0, b / 2.0 - db * x)
+
+    if side == "RS":
+        return (c / 2.0 - dc * y, a / 2.0, -b / 2.0 + db * x)
+
+    raise ValueError(f"Unknown side: {side}")
+
+
+def iter_wgs_merged_face_polygons(particle):
+    """
+    Yield merged metal polygons per box face.
+
+    Instead of:
+        one metal cell -> one HFSS sheet
+
+    this does:
+        touching metal cells on same face -> one merged HFSS polygon
+    """
+
+    face_boxes = {
+        "NC": [],
+        "FC": [],
+        "TF": [],
+        "BF": [],
+        "LS": [],
+        "RS": [],
+    }
+
+    for i, j, side, corners in iter_wgs_metal_cells(particle):
+        row, col = _local_cell_index(particle, i, j, side)
+
+        # shapely box uses x=column, y=row
+        face_boxes[side].append(
+            box(col, row, col + 1, row + 1)
+        )
+
+    for side, boxes in face_boxes.items():
+        if not boxes:
+            continue
+
+        merged = unary_union(boxes)
+
+        if isinstance(merged, Polygon):
+            polygons = [merged]
+        elif isinstance(merged, MultiPolygon):
+            polygons = list(merged.geoms)
+        else:
+            continue
+
+        for poly in polygons:
+            exterior = list(poly.exterior.coords)
+
+            # remove repeated closing point
+            if exterior[0] == exterior[-1]:
+                exterior = exterior[:-1]
+
+            points_3d = [
+                _face_vertex_to_3d(particle, side, x, y)
+                for x, y in exterior
+            ]
+
+            yield side, points_3d
 
 def build_wgs_geometry_script(
     particle: Any,
@@ -403,19 +519,19 @@ def build_wgs_geometry_script(
                 "Repair the particle first, or call write_wgs_geometry_script(..., validate_geometry=False) for debugging only."
             )
 
-    cells = list(iter_wgs_metal_cells(particle))
-    if not cells:
-        raise ValueError("The WGS particle has no metal cells to export.")
+    polygons = list(iter_wgs_merged_face_polygons(particle))
+    if not polygons:
+        raise ValueError("The WGS particle has no metal polygons to export.")
 
     prefix = _safe_hfss_name(object_prefix)
     commands: List[str] = []
 
-    for k, (i, j, side, corners) in enumerate(cells):
-        name = f"{prefix}_{k:05d}_{side}_{i}_{j}"
+    for k, (side, points) in enumerate(polygons):
+        name = f"{prefix}_{k:05d}_{side}_merged"
         commands.append(
             _build_polyline_sheet_command(
                 name,
-                corners,
+                points,
                 unit=unit,
                 material=material,
             )
@@ -426,7 +542,7 @@ def build_wgs_geometry_script(
     if clear_existing:
         script += _clear_existing_block(prefix)
 
-    script += "\n# Create %d WGS metal sheet rectangles.\n" % len(cells)
+    script += "\n# Create %d merged WGS face polygons.\n" % len(polygons)
     script += "\n\n".join(commands)
     script += _script_footer(save_project=save_project, close_ansys=close_ansys)
 

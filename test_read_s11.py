@@ -1,6 +1,6 @@
 from ansys_s11_bridge import read_s11_csv
 
-csv_path = r"C:\Users\vivix\OneDrive\Documents\Stuff\s11_export.csv"
+csv_path = r"C:\Users\rikhi\Desktop\s11_export.csv"
 
 result = read_s11_csv(csv_path)
 

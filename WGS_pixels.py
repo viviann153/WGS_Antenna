@@ -449,7 +449,7 @@ def mutate(particle, alpha = 0.02):
 
     for i in range(len(particle.map_mask)):
         for j in range(len(particle.map_mask[i])):
-            if random.random() < alpha and particle.map_mask[i][j]:
+            if random.random() > alpha and particle.map_mask[i][j]:
                 particle.conductor_grid[i][j] = not particle.conductor_grid[i][j]
 
     return particle

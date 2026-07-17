@@ -169,21 +169,23 @@ oDesign = oProject.SetActiveDesign(%r)
 
 oModule = oDesign.GetModule("ReportSetup")
 oModule.ExportToFile(%r, %r, False)
+oModule.ExportToFile(%r, %r, False)
 
 %s
 %s
 """ % (
-        cfg.PROJECT_PATH,
-        cfg.PROJECT_NAME,
-        cfg.DESIGN_NAME,
-        variable_blocks if variable_blocks else "# No variable updates requested",
-        analyze_line,
-        cfg.REPORT_NAME,
-        cfg.EXPORT_CSV,
-        save_line,
-        close_line,
-    )
-
+    cfg.PROJECT_PATH,
+    cfg.PROJECT_NAME,
+    cfg.DESIGN_NAME,
+    variable_blocks if variable_blocks else "# No variable updates requested",
+    analyze_line,
+    cfg.REPORT_NAME,
+    cfg.EXPORT_CSV,
+    cfg.GAIN_REPORT_NAME,
+    cfg.EXPORT_GAIN_CSV,
+    save_line,
+    close_line,
+)
 
 def write_export_script(variables: Optional[Mapping[str, Any]] = None) -> str:
     """
@@ -322,18 +324,35 @@ def read_s11_csv(csv_path: Optional[str] = None) -> S11Result:
 
 
 def run_ansys_export(
-    variables: Optional[Mapping[str, Any]] = None,
-    timeout: Optional[float] = None,
-) -> S11Result:
+    variables=None,
+    timeout=None,
+):
     """
-    Full workflow:
-        1. Generate the AEDT/IronPython export script.
-        2. Run ANSYS Electronics Desktop with -RunScript.
-        3. Read the exported CSV into Python.
+    Run HFSS, export both S11 and gain, and read both CSV files.
     """
+
+    # Delete old files so stale simulation results cannot be reused.
+    for csv_path in (cfg.EXPORT_CSV, cfg.EXPORT_GAIN_CSV):
+        if os.path.exists(csv_path):
+            os.remove(csv_path)
+
     write_export_script(variables=variables)
     run_ansys_script(timeout=timeout)
-    return read_s11_csv(cfg.EXPORT_CSV)
+
+    if not os.path.exists(cfg.EXPORT_CSV):
+        raise FileNotFoundError(
+            f"HFSS did not create the S11 CSV: {cfg.EXPORT_CSV}"
+        )
+
+    if not os.path.exists(cfg.EXPORT_GAIN_CSV):
+        raise FileNotFoundError(
+            f"HFSS did not create the gain CSV: {cfg.EXPORT_GAIN_CSV}"
+        )
+
+    s11_result = read_s11_csv(cfg.EXPORT_CSV)
+    gain_result = read_gain_csv(cfg.EXPORT_GAIN_CSV)
+
+    return s11_result, gain_result
 
 
 def objective_from_s11(result: S11Result) -> float:
@@ -361,3 +380,41 @@ if __name__ == "__main__":
         print("Frequency at minimum S11:", result.min_s11_frequency)
     else:
         print("No CSV found yet. After editing ansys_config.py, call run_ansys_export().")
+
+def read_gain_csv(csv_path):
+    import numpy as np
+    import pandas as pd
+
+    df = pd.read_csv(csv_path)
+
+    freq_col = None
+    gain_col = None
+
+    for col in df.columns:
+        col_lower = col.lower()
+
+        if "freq" in col_lower:
+            freq_col = col
+
+        if "gain" in col_lower:
+            gain_col = col
+
+    if freq_col is None:
+        raise ValueError(f"Could not find frequency column in gain CSV. Columns: {list(df.columns)}")
+
+    if gain_col is None:
+        raise ValueError(f"Could not find gain column in gain CSV. Columns: {list(df.columns)}")
+
+    frequency = df[freq_col].to_numpy(dtype=float)
+    gain = df[gain_col].to_numpy(dtype=float)
+
+    max_index = np.argmax(gain)
+
+    return {
+        "frequency": frequency,
+        "gain": gain,
+        "frequency_column": freq_col,
+        "gain_column": gain_col,
+        "max_gain": float(gain[max_index]),
+        "freq_of_best_gain": float(frequency[max_index]),
+    }
