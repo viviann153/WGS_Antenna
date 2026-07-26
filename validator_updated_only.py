@@ -14,23 +14,41 @@ Edge = Tuple[IntPoint, IntPoint]
 # Rectangular 2D-grid helpers
 # ---------------------------------------------------------------------------
 
-def check_grid_shape(grid: Sequence[Sequence[Union[int, bool]]]) -> None:
-    if not grid or not grid[0]:
-        raise ValueError("Grid cannot be empty.")
+def check_grid_shape(grid):
+    if grid is None:
+        raise ValueError(
+            "Grid cannot be None."
+        )
 
-    width = len(grid[0])
+    if len(grid) == 0:
+        raise ValueError(
+            "Grid cannot be empty."
+        )
 
-    for row in grid:
-        if len(row) != width:
+    if len(grid[0]) == 0:
+        raise ValueError(
+            "Grid rows cannot be empty."
+        )
+
+    expected_columns = len(grid[0])
+
+    for row_index, row in enumerate(grid):
+        if len(row) != expected_columns:
             raise ValueError(
-                "All rows must have the same length. "
-                "For WGS_Antenna objects, call validate_wgs_particle() or "
-                "wgs_to_rect_grid() first."
+                "Grid must be rectangular. "
+                f"Row {row_index} contains "
+                f"{len(row)} cells, but expected "
+                f"{expected_columns}."
             )
 
-        for value in row:
+        for column_index, value in enumerate(row):
             if value not in (0, 1, False, True):
-                raise ValueError("Grid values must only be 0 or 1 / False or True.")
+                raise ValueError(
+                    "Grid values must be binary. "
+                    f"Found {value!r} at "
+                    f"row {row_index}, "
+                    f"column {column_index}."
+                )
 
 
 def in_bounds(grid: Sequence[Sequence[Union[int, bool]]], r: int, c: int) -> bool:

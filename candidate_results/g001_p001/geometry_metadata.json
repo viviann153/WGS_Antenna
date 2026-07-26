@@ -1,0 +1,44 @@
+{
+  "top": {
+    "side": "top",
+    "shape": [
+      23,
+      19
+    ],
+    "cell_count": 437,
+    "metal_count": 253,
+    "metal_fraction": 0.5789473684210527,
+    "changed_count": 56,
+    "repair_passes": 1,
+    "is_valid": true,
+    "errors": [],
+    "isolated_cell_count": 0,
+    "diagonal_touch_count": 0,
+    "metal_component_count": 1
+  },
+  "bottom": {
+    "side": "bottom",
+    "shape": [
+      30,
+      35
+    ],
+    "cell_count": 1050,
+    "metal_count": 601,
+    "metal_fraction": 0.5723809523809524,
+    "changed_count": 156,
+    "repair_passes": 1,
+    "is_valid": true,
+    "errors": [],
+    "isolated_cell_count": 0,
+    "diagonal_touch_count": 0,
+    "metal_component_count": 1
+  },
+  "total_cell_count": 1487,
+  "variable_count": 1273,
+  "total_metal_count": 854,
+  "combined_metal_fraction": 0.574310692669805,
+  "transparency_fraction": 0.42568930733019505,
+  "repair_changed_count": 212,
+  "repair_fraction": 0.16653574234092694,
+  "geometry_hash": "b935eff3e50c88f39b1261ace01a688962525b7b4fee91afae4edc65bd3fb8d7"
+}

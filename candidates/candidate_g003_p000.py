@@ -39,7 +39,7 @@ for object_name in ('TopPatchTemplate', 'BottomGroundTemplate'):
     except Exception as exc:
         print("Could not delete template conductor", object_name, exc)
 
-# Create 71 top rectangles and 179 bottom rectangles.
+# Create 65 top rectangles and 157 bottom rectangles.
 oEditor.CreatePolyline(
     [
         "NAME:PolylineParameters",
@@ -76,9 +76,9 @@ oEditor.CreatePolyline(
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
             ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-23mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '21mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '17mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '17mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -104,10 +104,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '21mm', "Z:=", '1.6mm'],
             ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '19mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '19mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '21mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '13mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -133,10 +133,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '17mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '21mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '21mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '15mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -162,10 +162,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '17mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '21mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '21mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '17mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '17mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -191,10 +191,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '19mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '19mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '19mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '19mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '17mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '17mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -220,10 +220,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '17mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '19mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '19mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '15mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -249,10 +249,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '19mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '19mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '15mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '19mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '19mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '11mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -278,10 +278,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '19mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '19mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '11mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '19mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '19mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '17mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '17mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -307,10 +307,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '19mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '19mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '15mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '17mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '17mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-23mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -336,10 +336,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '17mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '17mm', "Z:=", '1.6mm'],
             ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '17mm', "Z:=", '1.6mm'],
             ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '15mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '15mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -365,10 +365,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '15mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '17mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '17mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '11mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -394,10 +394,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '15mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '17mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '17mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '11mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -423,10 +423,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '11mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '7mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '7mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -452,10 +452,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '15mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '11mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -469,122 +469,6 @@ oEditor.CreatePolyline(
     ],
     [
         "NAME:Attributes", "Name:=", 'WGS_CURRENT_TOP_00014', "Flags:=", "", "Color:=", '(255 128 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '7mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '7mm', "Z:=", '1.6mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_TOP_00015', "Flags:=", "", "Color:=", '(255 128 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '11mm', "Z:=", '1.6mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_TOP_00016', "Flags:=", "", "Color:=", '(255 128 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '13mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '13mm', "Z:=", '1.6mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_TOP_00017', "Flags:=", "", "Color:=", '(255 128 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-23mm', "Z:=", '1.6mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_TOP_00018', "Flags:=", "", "Color:=", '(255 128 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -613,6 +497,122 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_TOP_00015', "Flags:=", "", "Color:=", '(255 128 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '7mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '7mm', "Z:=", '1.6mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_TOP_00016', "Flags:=", "", "Color:=", '(255 128 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-9mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-9mm', "Z:=", '1.6mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_TOP_00017', "Flags:=", "", "Color:=", '(255 128 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '9mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '9mm', "Z:=", '1.6mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_TOP_00018', "Flags:=", "", "Color:=", '(255 128 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '11mm', "Z:=", '1.6mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
         "NAME:Attributes", "Name:=", 'WGS_CURRENT_TOP_00019', "Flags:=", "", "Color:=", '(255 128 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
@@ -626,10 +626,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '13mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '13mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '11mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '9mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '9mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -655,10 +655,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '13mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '13mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '11mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '5mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -684,10 +684,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '13mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '13mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '11mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-23mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -713,10 +713,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '13mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '13mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '11mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '9mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '9mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-3mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-3mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -742,10 +742,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '9mm', "Z:=", '1.6mm'],
             ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '9mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '9mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '5mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -771,10 +771,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-1mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-1mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '9mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '9mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '1mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '1mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -800,10 +800,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '9mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '9mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '3mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '3mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '9mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '9mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '7mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '7mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -829,10 +829,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '9mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '9mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '3mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '3mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '7mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '7mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '1mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '1mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -858,10 +858,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '9mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '9mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-1mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-1mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '7mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '7mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '5mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -887,10 +887,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '9mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '9mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '7mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '7mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-9mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-9mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -916,10 +916,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '9mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '9mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-1mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-1mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-11mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -945,10 +945,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '7mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '7mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-3mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-3mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '3mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '3mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -974,10 +974,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '7mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '7mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '5mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '5mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '3mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '3mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-3mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-3mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1003,10 +1003,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '7mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '7mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '5mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '5mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '3mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '3mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '1mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '1mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1032,10 +1032,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '5mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '5mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '1mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '1mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '3mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '3mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '1mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '1mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1061,10 +1061,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '5mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '1mm', "Z:=", '1.6mm'],
             ["NAME:PLPoint", "X:=", '13mm', "Y:=", '1mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '1mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-3mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-3mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1090,10 +1090,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '3mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '3mm', "Z:=", '1.6mm'],
             ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-1mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-1mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-1mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-3mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-3mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1119,10 +1119,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '3mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '3mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '1mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '1mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-1mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-1mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-5mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1148,10 +1148,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '3mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '3mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-1mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-1mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-3mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-3mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-11mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1177,10 +1177,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '1mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '1mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-5mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-5mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-3mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-3mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-5mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1206,10 +1206,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '1mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '1mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-5mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-5mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-11mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1235,10 +1235,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '1mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '1mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-5mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-5mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-9mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-9mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1264,10 +1264,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-1mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-1mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-3mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-3mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-5mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-7mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-7mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1293,10 +1293,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-3mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-3mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-9mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-9mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-7mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-7mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-13mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1322,10 +1322,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-3mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-3mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-9mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-9mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-7mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-7mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-11mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1351,10 +1351,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-3mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-3mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-5mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-5mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-9mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-9mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-11mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1380,10 +1380,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-5mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-5mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-7mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-7mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-9mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-9mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-11mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1409,10 +1409,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-7mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-7mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-9mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-9mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-9mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-9mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-11mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1438,10 +1438,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-7mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-7mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-13mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-13mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-15mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1467,10 +1467,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-7mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-7mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-11mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-15mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1496,10 +1496,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-7mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-7mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-11mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-17mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-17mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1525,10 +1525,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-9mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-9mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-11mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-15mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1554,10 +1554,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-13mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-13mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-15mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1583,10 +1583,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-19mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-19mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-13mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-19mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-19mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1612,10 +1612,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-15mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-19mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-19mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1641,10 +1641,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-11mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-19mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-19mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-23mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1670,10 +1670,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-13mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-13mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-17mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-17mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-17mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1699,10 +1699,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-13mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-13mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-15mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-23mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1728,10 +1728,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-17mm', "Z:=", '1.6mm'],
             ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-17mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-23mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1757,10 +1757,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-19mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-19mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-17mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-17mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-23mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1786,10 +1786,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-15mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-23mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-17mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-17mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-19mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-19mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1815,10 +1815,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-23mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-19mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-19mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-23mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1844,10 +1844,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-19mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-19mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-21mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-21mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-23mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1873,10 +1873,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-17mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-19mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-19mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-21mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-21mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-23mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1902,10 +1902,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-19mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-19mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-23mm', "Z:=", '1.6mm']
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-21mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-21mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-23mm', "Z:=", '1.6mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -1919,180 +1919,6 @@ oEditor.CreatePolyline(
     ],
     [
         "NAME:Attributes", "Name:=", 'WGS_CURRENT_TOP_00064', "Flags:=", "", "Color:=", '(255 128 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-19mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-19mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-23mm', "Z:=", '1.6mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_TOP_00065', "Flags:=", "", "Color:=", '(255 128 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-23mm', "Z:=", '1.6mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_TOP_00066', "Flags:=", "", "Color:=", '(255 128 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-23mm', "Z:=", '1.6mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_TOP_00067', "Flags:=", "", "Color:=", '(255 128 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-23mm', "Z:=", '1.6mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_TOP_00068', "Flags:=", "", "Color:=", '(255 128 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-23mm', "Z:=", '1.6mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_TOP_00069', "Flags:=", "", "Color:=", '(255 128 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-21mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-23mm', "Z:=", '1.6mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-23mm', "Z:=", '1.6mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_TOP_00070', "Flags:=", "", "Color:=", '(255 128 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -2134,8 +1960,8 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-35mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-35mm', "Y:=", '26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '26mm', "Z:=", '0mm'],
             ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '28mm', "Z:=", '0mm'],
             ["NAME:PLPoint", "X:=", '-35mm', "Y:=", '28mm', "Z:=", '0mm']
         ],
@@ -2163,10 +1989,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '28mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '28mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '28mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '28mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2193,8 +2019,8 @@ oEditor.CreatePolyline(
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
             ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '28mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '28mm', "Z:=", '0mm'],
             ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '28mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
@@ -2221,10 +2047,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '28mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '28mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '28mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '28mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2250,10 +2076,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '28mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '28mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '28mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '28mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2279,10 +2105,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '28mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '28mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '28mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '28mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2308,10 +2134,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '28mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '28mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '35mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '35mm', "Y:=", '28mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '28mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2337,10 +2163,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '28mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '28mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-35mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-35mm', "Y:=", '26mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2366,10 +2192,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '35mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '35mm', "Y:=", '28mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '28mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '26mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2395,10 +2221,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '26mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '26mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2424,10 +2250,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '26mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '26mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2453,10 +2279,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '26mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '26mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2482,10 +2308,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '26mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '26mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2511,10 +2337,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '26mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '26mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2540,10 +2366,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '26mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '24mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2569,10 +2395,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '26mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '24mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2598,10 +2424,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '26mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '24mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2627,10 +2453,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '24mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '24mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2656,10 +2482,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '24mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '24mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2685,10 +2511,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '24mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '24mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2714,10 +2540,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '24mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '24mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2743,10 +2569,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '24mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '22mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2772,10 +2598,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '24mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '22mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2801,10 +2627,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '24mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '22mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2830,10 +2656,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '24mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '22mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2859,10 +2685,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '22mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '22mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2888,10 +2714,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '22mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '22mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2917,10 +2743,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '22mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '35mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '35mm', "Y:=", '22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '22mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2946,10 +2772,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '22mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '20mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -2975,10 +2801,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '22mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '20mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3004,10 +2830,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '22mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '20mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3033,10 +2859,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '20mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '20mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3062,10 +2888,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '20mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '20mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3091,10 +2917,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '20mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '20mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3108,64 +2934,6 @@ oEditor.CreatePolyline(
     ],
     [
         "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00034', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '20mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00035', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '20mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00036', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -3194,6 +2962,64 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00035', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '18mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00036', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '18mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
         "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00037', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
@@ -3207,10 +3033,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '18mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '18mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3236,10 +3062,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '18mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '18mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3265,10 +3091,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '18mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '16mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3294,10 +3120,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '18mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '16mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3323,10 +3149,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '18mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '16mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3352,10 +3178,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '16mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '16mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3381,10 +3207,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '16mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '16mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3410,10 +3236,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '16mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '16mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3439,10 +3265,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '16mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '14mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3468,10 +3294,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '16mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '14mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3497,10 +3323,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-35mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-35mm', "Y:=", '14mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '14mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3526,10 +3352,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '14mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '14mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3555,95 +3381,8 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '14mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00050', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '14mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00051', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '14mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00052', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '10mm', "Z:=", '0mm'],
             ["NAME:PLPoint", "X:=", '13mm', "Y:=", '14mm', "Z:=", '0mm'],
             ["NAME:PLPoint", "X:=", '11mm', "Y:=", '14mm', "Z:=", '0mm']
         ],
@@ -3658,65 +3397,7 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00053', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '14mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00054', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '14mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00055', "Flags:=", "", "Color:=", '(255 210 0)',
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00050', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -3745,6 +3426,151 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00051', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '12mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00052', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '12mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00053', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '12mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00054', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '10mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00055', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '10mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
         "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00056', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
@@ -3758,10 +3584,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '12mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '10mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3787,10 +3613,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '12mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '10mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3816,10 +3642,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '12mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '0mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '0mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '10mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3845,10 +3671,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '12mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '10mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3874,10 +3700,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '12mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '8mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3903,10 +3729,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '12mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '8mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3932,10 +3758,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '10mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '8mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3961,10 +3787,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '10mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '8mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -3990,10 +3816,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '10mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '0mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '0mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '6mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4019,10 +3845,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '10mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '6mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4048,10 +3874,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '10mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '6mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4077,10 +3903,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '10mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '6mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4107,9 +3933,9 @@ oEditor.CreatePolyline(
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
             ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '8mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '4mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4135,10 +3961,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '8mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '4mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4164,10 +3990,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '8mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '0mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '0mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '2mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4193,10 +4019,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '6mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '0mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '0mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '2mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4222,10 +4048,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '6mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '2mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4251,10 +4077,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '6mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '2mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4280,10 +4106,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '6mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '0mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '0mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4309,10 +4135,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '6mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '0mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '0mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4338,10 +4164,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '6mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '0mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '0mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4367,10 +4193,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '6mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '0mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '0mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4396,10 +4222,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '6mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '-4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '0mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '0mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4425,10 +4251,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-4mm', "Z:=", '0mm'],
             ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '4mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-2mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4454,10 +4280,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '4mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-2mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4483,10 +4309,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '4mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-2mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4512,10 +4338,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '4mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '-4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '-4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '-2mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '-2mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4541,10 +4367,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '4mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-4mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4570,10 +4396,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '4mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-4mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4599,10 +4425,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '2mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-4mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4628,10 +4454,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '2mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-4mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4658,9 +4484,9 @@ oEditor.CreatePolyline(
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
             ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '2mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-4mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4686,10 +4512,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '2mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-4mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-4mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4715,10 +4541,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '2mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-6mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4744,10 +4570,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '2mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-6mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4773,10 +4599,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '2mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-6mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4802,10 +4628,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '0mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-6mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4831,10 +4657,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '0mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-6mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4860,10 +4686,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '0mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-6mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4889,10 +4715,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '0mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '-8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '-6mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-6mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4918,10 +4744,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '0mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-8mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4947,10 +4773,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '0mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '0mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-8mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -4976,10 +4802,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-2mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-8mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5005,10 +4831,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-2mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '-14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '-8mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-8mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5034,10 +4860,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-2mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-10mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5063,10 +4889,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-2mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-10mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5092,10 +4918,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '-2mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-2mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-10mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5121,10 +4947,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-4mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-10mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5150,10 +4976,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-4mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-10mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5179,10 +5005,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-4mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-10mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5208,10 +5034,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-4mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '-12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-10mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '-10mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5237,10 +5063,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-4mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-4mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-12mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5266,10 +5092,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-6mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-12mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5295,10 +5121,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-6mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-12mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5324,10 +5150,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-6mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-12mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5353,10 +5179,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-6mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-6mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-12mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5382,10 +5208,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-8mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-12mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-12mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5411,10 +5237,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-8mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-14mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5440,10 +5266,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-8mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-14mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5469,10 +5295,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-8mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-14mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5498,10 +5324,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-8mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-14mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5527,10 +5353,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-8mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-14mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5556,10 +5382,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '-18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '-8mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-8mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-14mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-14mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5585,10 +5411,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-10mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-16mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5614,10 +5440,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-10mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-16mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5643,10 +5469,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-10mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-16mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5672,10 +5498,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-10mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-16mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-16mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5701,10 +5527,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-10mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-18mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5730,10 +5556,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-10mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-10mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-18mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5759,10 +5585,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-12mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-18mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5788,10 +5614,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-12mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-18mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-18mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5817,10 +5643,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-12mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-20mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5846,10 +5672,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-12mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-20mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -5875,675 +5701,8 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-12mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00130', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-12mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00131', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-12mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-12mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00132', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-14mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00133', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-14mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00134', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-14mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00135', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-14mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00136', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-14mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00137', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-14mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '-14mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00138', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-16mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00139', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-16mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00140', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-16mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00141', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-16mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-16mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00142', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-18mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00143', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-18mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00144', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-18mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00145', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '7mm', "Y:=", '-18mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00146', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-18mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00147', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '-18mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00148', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-18mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '-18mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00149', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-20mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00150', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-20mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00151', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-20mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00152', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-26mm', "Z:=", '0mm'],
             ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-20mm', "Z:=", '0mm'],
             ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-20mm', "Z:=", '0mm']
         ],
@@ -6558,7 +5717,7 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00153', "Flags:=", "", "Color:=", '(255 210 0)',
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00130', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -6587,7 +5746,7 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00154', "Flags:=", "", "Color:=", '(255 210 0)',
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00131', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -6600,10 +5759,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '-20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-20mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-20mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -6616,7 +5775,7 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00155', "Flags:=", "", "Color:=", '(255 210 0)',
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00132', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -6629,10 +5788,39 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '-20mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00133', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '-26mm', "Z:=", '0mm'],
             ["NAME:PLPoint", "X:=", '27mm', "Y:=", '-20mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-20mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-20mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -6645,7 +5833,7 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00156', "Flags:=", "", "Color:=", '(255 210 0)',
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00134', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -6658,10 +5846,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-22mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '-20mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-20mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -6674,7 +5862,7 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00157', "Flags:=", "", "Color:=", '(255 210 0)',
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00135', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -6687,10 +5875,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-22mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-22mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -6703,7 +5891,7 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00158', "Flags:=", "", "Color:=", '(255 210 0)',
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00136', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -6716,10 +5904,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-22mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-21mm', "Y:=", '-22mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -6732,7 +5920,65 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00159', "Flags:=", "", "Color:=", '(255 210 0)',
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00137', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-22mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00138', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-1mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-22mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00139', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -6761,7 +6007,7 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00160', "Flags:=", "", "Color:=", '(255 210 0)',
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00140', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -6774,10 +6020,184 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-22mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-22mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00141', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-27mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-24mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00142', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-11mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-24mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00143', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-5mm', "Y:=", '-24mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00144', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '11mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '9mm', "Y:=", '-24mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00145', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-24mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '-24mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00146', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-30mm', "Z:=", '0mm'],
             ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '-24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '27mm', "Y:=", '-22mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-22mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-24mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -6790,7 +6210,7 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00161', "Flags:=", "", "Color:=", '(255 210 0)',
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00147', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -6803,97 +6223,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-24mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00162', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-9mm', "Y:=", '-24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-24mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00163', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '23mm', "Y:=", '-24mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-24mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00164', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-30mm', "Z:=", '0mm'],
             ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-30mm', "Z:=", '0mm'],
             ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-26mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-26mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -6906,7 +6239,7 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00165', "Flags:=", "", "Color:=", '(255 210 0)',
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00148', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -6919,10 +6252,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-30mm', "Z:=", '0mm'],
             ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-30mm', "Z:=", '0mm'],
             ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-26mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-26mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -6935,239 +6268,7 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00166', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-26mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00167', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '3mm', "Y:=", '-26mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00168', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '17mm', "Y:=", '-26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-26mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00169', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-26mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-26mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00170', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-28mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-29mm', "Y:=", '-28mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00171', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-28mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-23mm', "Y:=", '-28mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00172', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-15mm', "Y:=", '-28mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-17mm', "Y:=", '-28mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00173', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-7mm', "Y:=", '-28mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-13mm', "Y:=", '-28mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00174', "Flags:=", "", "Color:=", '(255 210 0)',
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00149', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -7182,8 +6283,8 @@ oEditor.CreatePolyline(
         ["NAME:PolylinePoints",
             ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-30mm', "Z:=", '0mm'],
             ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-28mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-28mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-3mm', "Y:=", '-26mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -7196,7 +6297,7 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00175', "Flags:=", "", "Color:=", '(255 210 0)',
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00150', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -7209,10 +6310,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '13mm', "Y:=", '-28mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '5mm', "Y:=", '-28mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '19mm', "Y:=", '-26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-26mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -7225,7 +6326,7 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00176', "Flags:=", "", "Color:=", '(255 210 0)',
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00151', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -7238,39 +6339,10 @@ oEditor.CreatePolyline(
         "IsPolylineCovered:=", True,
         "IsPolylineClosed:=", True,
         ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-28mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '21mm', "Y:=", '-28mm', "Z:=", '0mm']
-        ],
-        ["NAME:PolylineSegments",
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
-            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
-        ],
-        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
-         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
-         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
-    ],
-    [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00177', "Flags:=", "", "Color:=", '(255 210 0)',
-        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
-        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
-        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
-        "UseMaterialAppearance:=", False
-    ])
-
-oEditor.CreatePolyline(
-    [
-        "NAME:PolylineParameters",
-        "IsPolylineCovered:=", True,
-        "IsPolylineClosed:=", True,
-        ["NAME:PolylinePoints",
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-30mm', "Z:=", '0mm'],
             ["NAME:PLPoint", "X:=", '33mm', "Y:=", '-30mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '-28mm', "Z:=", '0mm'],
-            ["NAME:PLPoint", "X:=", '31mm', "Y:=", '-28mm', "Z:=", '0mm']
+            ["NAME:PLPoint", "X:=", '33mm', "Y:=", '-26mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-26mm', "Z:=", '0mm']
         ],
         ["NAME:PolylineSegments",
             ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
@@ -7283,7 +6355,123 @@ oEditor.CreatePolyline(
          "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
     ],
     [
-        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00178', "Flags:=", "", "Color:=", '(255 210 0)',
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00152', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-31mm', "Y:=", '-28mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-33mm', "Y:=", '-28mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00153', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-19mm', "Y:=", '-28mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '-25mm', "Y:=", '-28mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00154', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '15mm', "Y:=", '-28mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '1mm', "Y:=", '-28mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00155', "Flags:=", "", "Color:=", '(255 210 0)',
+        "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
+        "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
+        "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
+        "UseMaterialAppearance:=", False
+    ])
+
+oEditor.CreatePolyline(
+    [
+        "NAME:PolylineParameters",
+        "IsPolylineCovered:=", True,
+        "IsPolylineClosed:=", True,
+        ["NAME:PolylinePoints",
+            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-30mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '29mm', "Y:=", '-28mm', "Z:=", '0mm'],
+            ["NAME:PLPoint", "X:=", '25mm', "Y:=", '-28mm', "Z:=", '0mm']
+        ],
+        ["NAME:PolylineSegments",
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 0, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 1, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 2, "NoOfPoints:=", 2],
+            ["NAME:PLSegment", "SegmentType:=", "Line", "StartIndex:=", 3, "NoOfPoints:=", 2]
+        ],
+        ["NAME:PolylineXSection", "XSectionType:=", "None", "XSectionOrient:=", "Auto",
+         "XSectionWidth:=", "0mm", "XSectionTopWidth:=", "0mm", "XSectionHeight:=", "0mm",
+         "XSectionNumSegments:=", "0", "XSectionBendType:=", "Corner"]
+    ],
+    [
+        "NAME:Attributes", "Name:=", 'WGS_CURRENT_BOTTOM_00156', "Flags:=", "", "Color:=", '(255 210 0)',
         "Transparency:=", 0.35, "PartCoordinateSystem:=", "Global", "UDMId:=", "",
         "MaterialValue:=", "\"copper\"", "SolveInside:=", False, "ShellElement:=", False,
         "ShellElementThickness:=", "0mm", "IsMaterialEditable:=", True,
@@ -7295,7 +6483,7 @@ oEditor.CreatePolyline(
 # Unite generated top rectangles
 # ---------------------------------------------------------
 
-objects_to_unite = ['WGS_CURRENT_TOP_00000', 'WGS_CURRENT_TOP_00001', 'WGS_CURRENT_TOP_00002', 'WGS_CURRENT_TOP_00003', 'WGS_CURRENT_TOP_00004', 'WGS_CURRENT_TOP_00005', 'WGS_CURRENT_TOP_00006', 'WGS_CURRENT_TOP_00007', 'WGS_CURRENT_TOP_00008', 'WGS_CURRENT_TOP_00009', 'WGS_CURRENT_TOP_00010', 'WGS_CURRENT_TOP_00011', 'WGS_CURRENT_TOP_00012', 'WGS_CURRENT_TOP_00013', 'WGS_CURRENT_TOP_00014', 'WGS_CURRENT_TOP_00015', 'WGS_CURRENT_TOP_00016', 'WGS_CURRENT_TOP_00017', 'WGS_CURRENT_TOP_00018', 'WGS_CURRENT_TOP_00019', 'WGS_CURRENT_TOP_00020', 'WGS_CURRENT_TOP_00021', 'WGS_CURRENT_TOP_00022', 'WGS_CURRENT_TOP_00023', 'WGS_CURRENT_TOP_00024', 'WGS_CURRENT_TOP_00025', 'WGS_CURRENT_TOP_00026', 'WGS_CURRENT_TOP_00027', 'WGS_CURRENT_TOP_00028', 'WGS_CURRENT_TOP_00029', 'WGS_CURRENT_TOP_00030', 'WGS_CURRENT_TOP_00031', 'WGS_CURRENT_TOP_00032', 'WGS_CURRENT_TOP_00033', 'WGS_CURRENT_TOP_00034', 'WGS_CURRENT_TOP_00035', 'WGS_CURRENT_TOP_00036', 'WGS_CURRENT_TOP_00037', 'WGS_CURRENT_TOP_00038', 'WGS_CURRENT_TOP_00039', 'WGS_CURRENT_TOP_00040', 'WGS_CURRENT_TOP_00041', 'WGS_CURRENT_TOP_00042', 'WGS_CURRENT_TOP_00043', 'WGS_CURRENT_TOP_00044', 'WGS_CURRENT_TOP_00045', 'WGS_CURRENT_TOP_00046', 'WGS_CURRENT_TOP_00047', 'WGS_CURRENT_TOP_00048', 'WGS_CURRENT_TOP_00049', 'WGS_CURRENT_TOP_00050', 'WGS_CURRENT_TOP_00051', 'WGS_CURRENT_TOP_00052', 'WGS_CURRENT_TOP_00053', 'WGS_CURRENT_TOP_00054', 'WGS_CURRENT_TOP_00055', 'WGS_CURRENT_TOP_00056', 'WGS_CURRENT_TOP_00057', 'WGS_CURRENT_TOP_00058', 'WGS_CURRENT_TOP_00059', 'WGS_CURRENT_TOP_00060', 'WGS_CURRENT_TOP_00061', 'WGS_CURRENT_TOP_00062', 'WGS_CURRENT_TOP_00063', 'WGS_CURRENT_TOP_00064', 'WGS_CURRENT_TOP_00065', 'WGS_CURRENT_TOP_00066', 'WGS_CURRENT_TOP_00067', 'WGS_CURRENT_TOP_00068', 'WGS_CURRENT_TOP_00069', 'WGS_CURRENT_TOP_00070']
+objects_to_unite = ['WGS_CURRENT_TOP_00000', 'WGS_CURRENT_TOP_00001', 'WGS_CURRENT_TOP_00002', 'WGS_CURRENT_TOP_00003', 'WGS_CURRENT_TOP_00004', 'WGS_CURRENT_TOP_00005', 'WGS_CURRENT_TOP_00006', 'WGS_CURRENT_TOP_00007', 'WGS_CURRENT_TOP_00008', 'WGS_CURRENT_TOP_00009', 'WGS_CURRENT_TOP_00010', 'WGS_CURRENT_TOP_00011', 'WGS_CURRENT_TOP_00012', 'WGS_CURRENT_TOP_00013', 'WGS_CURRENT_TOP_00014', 'WGS_CURRENT_TOP_00015', 'WGS_CURRENT_TOP_00016', 'WGS_CURRENT_TOP_00017', 'WGS_CURRENT_TOP_00018', 'WGS_CURRENT_TOP_00019', 'WGS_CURRENT_TOP_00020', 'WGS_CURRENT_TOP_00021', 'WGS_CURRENT_TOP_00022', 'WGS_CURRENT_TOP_00023', 'WGS_CURRENT_TOP_00024', 'WGS_CURRENT_TOP_00025', 'WGS_CURRENT_TOP_00026', 'WGS_CURRENT_TOP_00027', 'WGS_CURRENT_TOP_00028', 'WGS_CURRENT_TOP_00029', 'WGS_CURRENT_TOP_00030', 'WGS_CURRENT_TOP_00031', 'WGS_CURRENT_TOP_00032', 'WGS_CURRENT_TOP_00033', 'WGS_CURRENT_TOP_00034', 'WGS_CURRENT_TOP_00035', 'WGS_CURRENT_TOP_00036', 'WGS_CURRENT_TOP_00037', 'WGS_CURRENT_TOP_00038', 'WGS_CURRENT_TOP_00039', 'WGS_CURRENT_TOP_00040', 'WGS_CURRENT_TOP_00041', 'WGS_CURRENT_TOP_00042', 'WGS_CURRENT_TOP_00043', 'WGS_CURRENT_TOP_00044', 'WGS_CURRENT_TOP_00045', 'WGS_CURRENT_TOP_00046', 'WGS_CURRENT_TOP_00047', 'WGS_CURRENT_TOP_00048', 'WGS_CURRENT_TOP_00049', 'WGS_CURRENT_TOP_00050', 'WGS_CURRENT_TOP_00051', 'WGS_CURRENT_TOP_00052', 'WGS_CURRENT_TOP_00053', 'WGS_CURRENT_TOP_00054', 'WGS_CURRENT_TOP_00055', 'WGS_CURRENT_TOP_00056', 'WGS_CURRENT_TOP_00057', 'WGS_CURRENT_TOP_00058', 'WGS_CURRENT_TOP_00059', 'WGS_CURRENT_TOP_00060', 'WGS_CURRENT_TOP_00061', 'WGS_CURRENT_TOP_00062', 'WGS_CURRENT_TOP_00063', 'WGS_CURRENT_TOP_00064']
 
 print(
     "Uniting",
@@ -7334,7 +6522,7 @@ except Exception as unite_error:
 # Unite generated bottom rectangles
 # ---------------------------------------------------------
 
-objects_to_unite = ['WGS_CURRENT_BOTTOM_00000', 'WGS_CURRENT_BOTTOM_00001', 'WGS_CURRENT_BOTTOM_00002', 'WGS_CURRENT_BOTTOM_00003', 'WGS_CURRENT_BOTTOM_00004', 'WGS_CURRENT_BOTTOM_00005', 'WGS_CURRENT_BOTTOM_00006', 'WGS_CURRENT_BOTTOM_00007', 'WGS_CURRENT_BOTTOM_00008', 'WGS_CURRENT_BOTTOM_00009', 'WGS_CURRENT_BOTTOM_00010', 'WGS_CURRENT_BOTTOM_00011', 'WGS_CURRENT_BOTTOM_00012', 'WGS_CURRENT_BOTTOM_00013', 'WGS_CURRENT_BOTTOM_00014', 'WGS_CURRENT_BOTTOM_00015', 'WGS_CURRENT_BOTTOM_00016', 'WGS_CURRENT_BOTTOM_00017', 'WGS_CURRENT_BOTTOM_00018', 'WGS_CURRENT_BOTTOM_00019', 'WGS_CURRENT_BOTTOM_00020', 'WGS_CURRENT_BOTTOM_00021', 'WGS_CURRENT_BOTTOM_00022', 'WGS_CURRENT_BOTTOM_00023', 'WGS_CURRENT_BOTTOM_00024', 'WGS_CURRENT_BOTTOM_00025', 'WGS_CURRENT_BOTTOM_00026', 'WGS_CURRENT_BOTTOM_00027', 'WGS_CURRENT_BOTTOM_00028', 'WGS_CURRENT_BOTTOM_00029', 'WGS_CURRENT_BOTTOM_00030', 'WGS_CURRENT_BOTTOM_00031', 'WGS_CURRENT_BOTTOM_00032', 'WGS_CURRENT_BOTTOM_00033', 'WGS_CURRENT_BOTTOM_00034', 'WGS_CURRENT_BOTTOM_00035', 'WGS_CURRENT_BOTTOM_00036', 'WGS_CURRENT_BOTTOM_00037', 'WGS_CURRENT_BOTTOM_00038', 'WGS_CURRENT_BOTTOM_00039', 'WGS_CURRENT_BOTTOM_00040', 'WGS_CURRENT_BOTTOM_00041', 'WGS_CURRENT_BOTTOM_00042', 'WGS_CURRENT_BOTTOM_00043', 'WGS_CURRENT_BOTTOM_00044', 'WGS_CURRENT_BOTTOM_00045', 'WGS_CURRENT_BOTTOM_00046', 'WGS_CURRENT_BOTTOM_00047', 'WGS_CURRENT_BOTTOM_00048', 'WGS_CURRENT_BOTTOM_00049', 'WGS_CURRENT_BOTTOM_00050', 'WGS_CURRENT_BOTTOM_00051', 'WGS_CURRENT_BOTTOM_00052', 'WGS_CURRENT_BOTTOM_00053', 'WGS_CURRENT_BOTTOM_00054', 'WGS_CURRENT_BOTTOM_00055', 'WGS_CURRENT_BOTTOM_00056', 'WGS_CURRENT_BOTTOM_00057', 'WGS_CURRENT_BOTTOM_00058', 'WGS_CURRENT_BOTTOM_00059', 'WGS_CURRENT_BOTTOM_00060', 'WGS_CURRENT_BOTTOM_00061', 'WGS_CURRENT_BOTTOM_00062', 'WGS_CURRENT_BOTTOM_00063', 'WGS_CURRENT_BOTTOM_00064', 'WGS_CURRENT_BOTTOM_00065', 'WGS_CURRENT_BOTTOM_00066', 'WGS_CURRENT_BOTTOM_00067', 'WGS_CURRENT_BOTTOM_00068', 'WGS_CURRENT_BOTTOM_00069', 'WGS_CURRENT_BOTTOM_00070', 'WGS_CURRENT_BOTTOM_00071', 'WGS_CURRENT_BOTTOM_00072', 'WGS_CURRENT_BOTTOM_00073', 'WGS_CURRENT_BOTTOM_00074', 'WGS_CURRENT_BOTTOM_00075', 'WGS_CURRENT_BOTTOM_00076', 'WGS_CURRENT_BOTTOM_00077', 'WGS_CURRENT_BOTTOM_00078', 'WGS_CURRENT_BOTTOM_00079', 'WGS_CURRENT_BOTTOM_00080', 'WGS_CURRENT_BOTTOM_00081', 'WGS_CURRENT_BOTTOM_00082', 'WGS_CURRENT_BOTTOM_00083', 'WGS_CURRENT_BOTTOM_00084', 'WGS_CURRENT_BOTTOM_00085', 'WGS_CURRENT_BOTTOM_00086', 'WGS_CURRENT_BOTTOM_00087', 'WGS_CURRENT_BOTTOM_00088', 'WGS_CURRENT_BOTTOM_00089', 'WGS_CURRENT_BOTTOM_00090', 'WGS_CURRENT_BOTTOM_00091', 'WGS_CURRENT_BOTTOM_00092', 'WGS_CURRENT_BOTTOM_00093', 'WGS_CURRENT_BOTTOM_00094', 'WGS_CURRENT_BOTTOM_00095', 'WGS_CURRENT_BOTTOM_00096', 'WGS_CURRENT_BOTTOM_00097', 'WGS_CURRENT_BOTTOM_00098', 'WGS_CURRENT_BOTTOM_00099', 'WGS_CURRENT_BOTTOM_00100', 'WGS_CURRENT_BOTTOM_00101', 'WGS_CURRENT_BOTTOM_00102', 'WGS_CURRENT_BOTTOM_00103', 'WGS_CURRENT_BOTTOM_00104', 'WGS_CURRENT_BOTTOM_00105', 'WGS_CURRENT_BOTTOM_00106', 'WGS_CURRENT_BOTTOM_00107', 'WGS_CURRENT_BOTTOM_00108', 'WGS_CURRENT_BOTTOM_00109', 'WGS_CURRENT_BOTTOM_00110', 'WGS_CURRENT_BOTTOM_00111', 'WGS_CURRENT_BOTTOM_00112', 'WGS_CURRENT_BOTTOM_00113', 'WGS_CURRENT_BOTTOM_00114', 'WGS_CURRENT_BOTTOM_00115', 'WGS_CURRENT_BOTTOM_00116', 'WGS_CURRENT_BOTTOM_00117', 'WGS_CURRENT_BOTTOM_00118', 'WGS_CURRENT_BOTTOM_00119', 'WGS_CURRENT_BOTTOM_00120', 'WGS_CURRENT_BOTTOM_00121', 'WGS_CURRENT_BOTTOM_00122', 'WGS_CURRENT_BOTTOM_00123', 'WGS_CURRENT_BOTTOM_00124', 'WGS_CURRENT_BOTTOM_00125', 'WGS_CURRENT_BOTTOM_00126', 'WGS_CURRENT_BOTTOM_00127', 'WGS_CURRENT_BOTTOM_00128', 'WGS_CURRENT_BOTTOM_00129', 'WGS_CURRENT_BOTTOM_00130', 'WGS_CURRENT_BOTTOM_00131', 'WGS_CURRENT_BOTTOM_00132', 'WGS_CURRENT_BOTTOM_00133', 'WGS_CURRENT_BOTTOM_00134', 'WGS_CURRENT_BOTTOM_00135', 'WGS_CURRENT_BOTTOM_00136', 'WGS_CURRENT_BOTTOM_00137', 'WGS_CURRENT_BOTTOM_00138', 'WGS_CURRENT_BOTTOM_00139', 'WGS_CURRENT_BOTTOM_00140', 'WGS_CURRENT_BOTTOM_00141', 'WGS_CURRENT_BOTTOM_00142', 'WGS_CURRENT_BOTTOM_00143', 'WGS_CURRENT_BOTTOM_00144', 'WGS_CURRENT_BOTTOM_00145', 'WGS_CURRENT_BOTTOM_00146', 'WGS_CURRENT_BOTTOM_00147', 'WGS_CURRENT_BOTTOM_00148', 'WGS_CURRENT_BOTTOM_00149', 'WGS_CURRENT_BOTTOM_00150', 'WGS_CURRENT_BOTTOM_00151', 'WGS_CURRENT_BOTTOM_00152', 'WGS_CURRENT_BOTTOM_00153', 'WGS_CURRENT_BOTTOM_00154', 'WGS_CURRENT_BOTTOM_00155', 'WGS_CURRENT_BOTTOM_00156', 'WGS_CURRENT_BOTTOM_00157', 'WGS_CURRENT_BOTTOM_00158', 'WGS_CURRENT_BOTTOM_00159', 'WGS_CURRENT_BOTTOM_00160', 'WGS_CURRENT_BOTTOM_00161', 'WGS_CURRENT_BOTTOM_00162', 'WGS_CURRENT_BOTTOM_00163', 'WGS_CURRENT_BOTTOM_00164', 'WGS_CURRENT_BOTTOM_00165', 'WGS_CURRENT_BOTTOM_00166', 'WGS_CURRENT_BOTTOM_00167', 'WGS_CURRENT_BOTTOM_00168', 'WGS_CURRENT_BOTTOM_00169', 'WGS_CURRENT_BOTTOM_00170', 'WGS_CURRENT_BOTTOM_00171', 'WGS_CURRENT_BOTTOM_00172', 'WGS_CURRENT_BOTTOM_00173', 'WGS_CURRENT_BOTTOM_00174', 'WGS_CURRENT_BOTTOM_00175', 'WGS_CURRENT_BOTTOM_00176', 'WGS_CURRENT_BOTTOM_00177', 'WGS_CURRENT_BOTTOM_00178']
+objects_to_unite = ['WGS_CURRENT_BOTTOM_00000', 'WGS_CURRENT_BOTTOM_00001', 'WGS_CURRENT_BOTTOM_00002', 'WGS_CURRENT_BOTTOM_00003', 'WGS_CURRENT_BOTTOM_00004', 'WGS_CURRENT_BOTTOM_00005', 'WGS_CURRENT_BOTTOM_00006', 'WGS_CURRENT_BOTTOM_00007', 'WGS_CURRENT_BOTTOM_00008', 'WGS_CURRENT_BOTTOM_00009', 'WGS_CURRENT_BOTTOM_00010', 'WGS_CURRENT_BOTTOM_00011', 'WGS_CURRENT_BOTTOM_00012', 'WGS_CURRENT_BOTTOM_00013', 'WGS_CURRENT_BOTTOM_00014', 'WGS_CURRENT_BOTTOM_00015', 'WGS_CURRENT_BOTTOM_00016', 'WGS_CURRENT_BOTTOM_00017', 'WGS_CURRENT_BOTTOM_00018', 'WGS_CURRENT_BOTTOM_00019', 'WGS_CURRENT_BOTTOM_00020', 'WGS_CURRENT_BOTTOM_00021', 'WGS_CURRENT_BOTTOM_00022', 'WGS_CURRENT_BOTTOM_00023', 'WGS_CURRENT_BOTTOM_00024', 'WGS_CURRENT_BOTTOM_00025', 'WGS_CURRENT_BOTTOM_00026', 'WGS_CURRENT_BOTTOM_00027', 'WGS_CURRENT_BOTTOM_00028', 'WGS_CURRENT_BOTTOM_00029', 'WGS_CURRENT_BOTTOM_00030', 'WGS_CURRENT_BOTTOM_00031', 'WGS_CURRENT_BOTTOM_00032', 'WGS_CURRENT_BOTTOM_00033', 'WGS_CURRENT_BOTTOM_00034', 'WGS_CURRENT_BOTTOM_00035', 'WGS_CURRENT_BOTTOM_00036', 'WGS_CURRENT_BOTTOM_00037', 'WGS_CURRENT_BOTTOM_00038', 'WGS_CURRENT_BOTTOM_00039', 'WGS_CURRENT_BOTTOM_00040', 'WGS_CURRENT_BOTTOM_00041', 'WGS_CURRENT_BOTTOM_00042', 'WGS_CURRENT_BOTTOM_00043', 'WGS_CURRENT_BOTTOM_00044', 'WGS_CURRENT_BOTTOM_00045', 'WGS_CURRENT_BOTTOM_00046', 'WGS_CURRENT_BOTTOM_00047', 'WGS_CURRENT_BOTTOM_00048', 'WGS_CURRENT_BOTTOM_00049', 'WGS_CURRENT_BOTTOM_00050', 'WGS_CURRENT_BOTTOM_00051', 'WGS_CURRENT_BOTTOM_00052', 'WGS_CURRENT_BOTTOM_00053', 'WGS_CURRENT_BOTTOM_00054', 'WGS_CURRENT_BOTTOM_00055', 'WGS_CURRENT_BOTTOM_00056', 'WGS_CURRENT_BOTTOM_00057', 'WGS_CURRENT_BOTTOM_00058', 'WGS_CURRENT_BOTTOM_00059', 'WGS_CURRENT_BOTTOM_00060', 'WGS_CURRENT_BOTTOM_00061', 'WGS_CURRENT_BOTTOM_00062', 'WGS_CURRENT_BOTTOM_00063', 'WGS_CURRENT_BOTTOM_00064', 'WGS_CURRENT_BOTTOM_00065', 'WGS_CURRENT_BOTTOM_00066', 'WGS_CURRENT_BOTTOM_00067', 'WGS_CURRENT_BOTTOM_00068', 'WGS_CURRENT_BOTTOM_00069', 'WGS_CURRENT_BOTTOM_00070', 'WGS_CURRENT_BOTTOM_00071', 'WGS_CURRENT_BOTTOM_00072', 'WGS_CURRENT_BOTTOM_00073', 'WGS_CURRENT_BOTTOM_00074', 'WGS_CURRENT_BOTTOM_00075', 'WGS_CURRENT_BOTTOM_00076', 'WGS_CURRENT_BOTTOM_00077', 'WGS_CURRENT_BOTTOM_00078', 'WGS_CURRENT_BOTTOM_00079', 'WGS_CURRENT_BOTTOM_00080', 'WGS_CURRENT_BOTTOM_00081', 'WGS_CURRENT_BOTTOM_00082', 'WGS_CURRENT_BOTTOM_00083', 'WGS_CURRENT_BOTTOM_00084', 'WGS_CURRENT_BOTTOM_00085', 'WGS_CURRENT_BOTTOM_00086', 'WGS_CURRENT_BOTTOM_00087', 'WGS_CURRENT_BOTTOM_00088', 'WGS_CURRENT_BOTTOM_00089', 'WGS_CURRENT_BOTTOM_00090', 'WGS_CURRENT_BOTTOM_00091', 'WGS_CURRENT_BOTTOM_00092', 'WGS_CURRENT_BOTTOM_00093', 'WGS_CURRENT_BOTTOM_00094', 'WGS_CURRENT_BOTTOM_00095', 'WGS_CURRENT_BOTTOM_00096', 'WGS_CURRENT_BOTTOM_00097', 'WGS_CURRENT_BOTTOM_00098', 'WGS_CURRENT_BOTTOM_00099', 'WGS_CURRENT_BOTTOM_00100', 'WGS_CURRENT_BOTTOM_00101', 'WGS_CURRENT_BOTTOM_00102', 'WGS_CURRENT_BOTTOM_00103', 'WGS_CURRENT_BOTTOM_00104', 'WGS_CURRENT_BOTTOM_00105', 'WGS_CURRENT_BOTTOM_00106', 'WGS_CURRENT_BOTTOM_00107', 'WGS_CURRENT_BOTTOM_00108', 'WGS_CURRENT_BOTTOM_00109', 'WGS_CURRENT_BOTTOM_00110', 'WGS_CURRENT_BOTTOM_00111', 'WGS_CURRENT_BOTTOM_00112', 'WGS_CURRENT_BOTTOM_00113', 'WGS_CURRENT_BOTTOM_00114', 'WGS_CURRENT_BOTTOM_00115', 'WGS_CURRENT_BOTTOM_00116', 'WGS_CURRENT_BOTTOM_00117', 'WGS_CURRENT_BOTTOM_00118', 'WGS_CURRENT_BOTTOM_00119', 'WGS_CURRENT_BOTTOM_00120', 'WGS_CURRENT_BOTTOM_00121', 'WGS_CURRENT_BOTTOM_00122', 'WGS_CURRENT_BOTTOM_00123', 'WGS_CURRENT_BOTTOM_00124', 'WGS_CURRENT_BOTTOM_00125', 'WGS_CURRENT_BOTTOM_00126', 'WGS_CURRENT_BOTTOM_00127', 'WGS_CURRENT_BOTTOM_00128', 'WGS_CURRENT_BOTTOM_00129', 'WGS_CURRENT_BOTTOM_00130', 'WGS_CURRENT_BOTTOM_00131', 'WGS_CURRENT_BOTTOM_00132', 'WGS_CURRENT_BOTTOM_00133', 'WGS_CURRENT_BOTTOM_00134', 'WGS_CURRENT_BOTTOM_00135', 'WGS_CURRENT_BOTTOM_00136', 'WGS_CURRENT_BOTTOM_00137', 'WGS_CURRENT_BOTTOM_00138', 'WGS_CURRENT_BOTTOM_00139', 'WGS_CURRENT_BOTTOM_00140', 'WGS_CURRENT_BOTTOM_00141', 'WGS_CURRENT_BOTTOM_00142', 'WGS_CURRENT_BOTTOM_00143', 'WGS_CURRENT_BOTTOM_00144', 'WGS_CURRENT_BOTTOM_00145', 'WGS_CURRENT_BOTTOM_00146', 'WGS_CURRENT_BOTTOM_00147', 'WGS_CURRENT_BOTTOM_00148', 'WGS_CURRENT_BOTTOM_00149', 'WGS_CURRENT_BOTTOM_00150', 'WGS_CURRENT_BOTTOM_00151', 'WGS_CURRENT_BOTTOM_00152', 'WGS_CURRENT_BOTTOM_00153', 'WGS_CURRENT_BOTTOM_00154', 'WGS_CURRENT_BOTTOM_00155', 'WGS_CURRENT_BOTTOM_00156']
 
 print(
     "Uniting",
@@ -7447,12 +6635,12 @@ print(
 import os
 import traceback
 
-generated_objects = ['WGS_CURRENT_TOP_00000', 'WGS_CURRENT_TOP_00001', 'WGS_CURRENT_TOP_00002', 'WGS_CURRENT_TOP_00003', 'WGS_CURRENT_TOP_00004', 'WGS_CURRENT_TOP_00005', 'WGS_CURRENT_TOP_00006', 'WGS_CURRENT_TOP_00007', 'WGS_CURRENT_TOP_00008', 'WGS_CURRENT_TOP_00009', 'WGS_CURRENT_TOP_00010', 'WGS_CURRENT_TOP_00011', 'WGS_CURRENT_TOP_00012', 'WGS_CURRENT_TOP_00013', 'WGS_CURRENT_TOP_00014', 'WGS_CURRENT_TOP_00015', 'WGS_CURRENT_TOP_00016', 'WGS_CURRENT_TOP_00017', 'WGS_CURRENT_TOP_00018', 'WGS_CURRENT_TOP_00019', 'WGS_CURRENT_TOP_00020', 'WGS_CURRENT_TOP_00021', 'WGS_CURRENT_TOP_00022', 'WGS_CURRENT_TOP_00023', 'WGS_CURRENT_TOP_00024', 'WGS_CURRENT_TOP_00025', 'WGS_CURRENT_TOP_00026', 'WGS_CURRENT_TOP_00027', 'WGS_CURRENT_TOP_00028', 'WGS_CURRENT_TOP_00029', 'WGS_CURRENT_TOP_00030', 'WGS_CURRENT_TOP_00031', 'WGS_CURRENT_TOP_00032', 'WGS_CURRENT_TOP_00033', 'WGS_CURRENT_TOP_00034', 'WGS_CURRENT_TOP_00035', 'WGS_CURRENT_TOP_00036', 'WGS_CURRENT_TOP_00037', 'WGS_CURRENT_TOP_00038', 'WGS_CURRENT_TOP_00039', 'WGS_CURRENT_TOP_00040', 'WGS_CURRENT_TOP_00041', 'WGS_CURRENT_TOP_00042', 'WGS_CURRENT_TOP_00043', 'WGS_CURRENT_TOP_00044', 'WGS_CURRENT_TOP_00045', 'WGS_CURRENT_TOP_00046', 'WGS_CURRENT_TOP_00047', 'WGS_CURRENT_TOP_00048', 'WGS_CURRENT_TOP_00049', 'WGS_CURRENT_TOP_00050', 'WGS_CURRENT_TOP_00051', 'WGS_CURRENT_TOP_00052', 'WGS_CURRENT_TOP_00053', 'WGS_CURRENT_TOP_00054', 'WGS_CURRENT_TOP_00055', 'WGS_CURRENT_TOP_00056', 'WGS_CURRENT_TOP_00057', 'WGS_CURRENT_TOP_00058', 'WGS_CURRENT_TOP_00059', 'WGS_CURRENT_TOP_00060', 'WGS_CURRENT_TOP_00061', 'WGS_CURRENT_TOP_00062', 'WGS_CURRENT_TOP_00063', 'WGS_CURRENT_TOP_00064', 'WGS_CURRENT_TOP_00065', 'WGS_CURRENT_TOP_00066', 'WGS_CURRENT_TOP_00067', 'WGS_CURRENT_TOP_00068', 'WGS_CURRENT_TOP_00069', 'WGS_CURRENT_TOP_00070', 'WGS_CURRENT_BOTTOM_00000', 'WGS_CURRENT_BOTTOM_00001', 'WGS_CURRENT_BOTTOM_00002', 'WGS_CURRENT_BOTTOM_00003', 'WGS_CURRENT_BOTTOM_00004', 'WGS_CURRENT_BOTTOM_00005', 'WGS_CURRENT_BOTTOM_00006', 'WGS_CURRENT_BOTTOM_00007', 'WGS_CURRENT_BOTTOM_00008', 'WGS_CURRENT_BOTTOM_00009', 'WGS_CURRENT_BOTTOM_00010', 'WGS_CURRENT_BOTTOM_00011', 'WGS_CURRENT_BOTTOM_00012', 'WGS_CURRENT_BOTTOM_00013', 'WGS_CURRENT_BOTTOM_00014', 'WGS_CURRENT_BOTTOM_00015', 'WGS_CURRENT_BOTTOM_00016', 'WGS_CURRENT_BOTTOM_00017', 'WGS_CURRENT_BOTTOM_00018', 'WGS_CURRENT_BOTTOM_00019', 'WGS_CURRENT_BOTTOM_00020', 'WGS_CURRENT_BOTTOM_00021', 'WGS_CURRENT_BOTTOM_00022', 'WGS_CURRENT_BOTTOM_00023', 'WGS_CURRENT_BOTTOM_00024', 'WGS_CURRENT_BOTTOM_00025', 'WGS_CURRENT_BOTTOM_00026', 'WGS_CURRENT_BOTTOM_00027', 'WGS_CURRENT_BOTTOM_00028', 'WGS_CURRENT_BOTTOM_00029', 'WGS_CURRENT_BOTTOM_00030', 'WGS_CURRENT_BOTTOM_00031', 'WGS_CURRENT_BOTTOM_00032', 'WGS_CURRENT_BOTTOM_00033', 'WGS_CURRENT_BOTTOM_00034', 'WGS_CURRENT_BOTTOM_00035', 'WGS_CURRENT_BOTTOM_00036', 'WGS_CURRENT_BOTTOM_00037', 'WGS_CURRENT_BOTTOM_00038', 'WGS_CURRENT_BOTTOM_00039', 'WGS_CURRENT_BOTTOM_00040', 'WGS_CURRENT_BOTTOM_00041', 'WGS_CURRENT_BOTTOM_00042', 'WGS_CURRENT_BOTTOM_00043', 'WGS_CURRENT_BOTTOM_00044', 'WGS_CURRENT_BOTTOM_00045', 'WGS_CURRENT_BOTTOM_00046', 'WGS_CURRENT_BOTTOM_00047', 'WGS_CURRENT_BOTTOM_00048', 'WGS_CURRENT_BOTTOM_00049', 'WGS_CURRENT_BOTTOM_00050', 'WGS_CURRENT_BOTTOM_00051', 'WGS_CURRENT_BOTTOM_00052', 'WGS_CURRENT_BOTTOM_00053', 'WGS_CURRENT_BOTTOM_00054', 'WGS_CURRENT_BOTTOM_00055', 'WGS_CURRENT_BOTTOM_00056', 'WGS_CURRENT_BOTTOM_00057', 'WGS_CURRENT_BOTTOM_00058', 'WGS_CURRENT_BOTTOM_00059', 'WGS_CURRENT_BOTTOM_00060', 'WGS_CURRENT_BOTTOM_00061', 'WGS_CURRENT_BOTTOM_00062', 'WGS_CURRENT_BOTTOM_00063', 'WGS_CURRENT_BOTTOM_00064', 'WGS_CURRENT_BOTTOM_00065', 'WGS_CURRENT_BOTTOM_00066', 'WGS_CURRENT_BOTTOM_00067', 'WGS_CURRENT_BOTTOM_00068', 'WGS_CURRENT_BOTTOM_00069', 'WGS_CURRENT_BOTTOM_00070', 'WGS_CURRENT_BOTTOM_00071', 'WGS_CURRENT_BOTTOM_00072', 'WGS_CURRENT_BOTTOM_00073', 'WGS_CURRENT_BOTTOM_00074', 'WGS_CURRENT_BOTTOM_00075', 'WGS_CURRENT_BOTTOM_00076', 'WGS_CURRENT_BOTTOM_00077', 'WGS_CURRENT_BOTTOM_00078', 'WGS_CURRENT_BOTTOM_00079', 'WGS_CURRENT_BOTTOM_00080', 'WGS_CURRENT_BOTTOM_00081', 'WGS_CURRENT_BOTTOM_00082', 'WGS_CURRENT_BOTTOM_00083', 'WGS_CURRENT_BOTTOM_00084', 'WGS_CURRENT_BOTTOM_00085', 'WGS_CURRENT_BOTTOM_00086', 'WGS_CURRENT_BOTTOM_00087', 'WGS_CURRENT_BOTTOM_00088', 'WGS_CURRENT_BOTTOM_00089', 'WGS_CURRENT_BOTTOM_00090', 'WGS_CURRENT_BOTTOM_00091', 'WGS_CURRENT_BOTTOM_00092', 'WGS_CURRENT_BOTTOM_00093', 'WGS_CURRENT_BOTTOM_00094', 'WGS_CURRENT_BOTTOM_00095', 'WGS_CURRENT_BOTTOM_00096', 'WGS_CURRENT_BOTTOM_00097', 'WGS_CURRENT_BOTTOM_00098', 'WGS_CURRENT_BOTTOM_00099', 'WGS_CURRENT_BOTTOM_00100', 'WGS_CURRENT_BOTTOM_00101', 'WGS_CURRENT_BOTTOM_00102', 'WGS_CURRENT_BOTTOM_00103', 'WGS_CURRENT_BOTTOM_00104', 'WGS_CURRENT_BOTTOM_00105', 'WGS_CURRENT_BOTTOM_00106', 'WGS_CURRENT_BOTTOM_00107', 'WGS_CURRENT_BOTTOM_00108', 'WGS_CURRENT_BOTTOM_00109', 'WGS_CURRENT_BOTTOM_00110', 'WGS_CURRENT_BOTTOM_00111', 'WGS_CURRENT_BOTTOM_00112', 'WGS_CURRENT_BOTTOM_00113', 'WGS_CURRENT_BOTTOM_00114', 'WGS_CURRENT_BOTTOM_00115', 'WGS_CURRENT_BOTTOM_00116', 'WGS_CURRENT_BOTTOM_00117', 'WGS_CURRENT_BOTTOM_00118', 'WGS_CURRENT_BOTTOM_00119', 'WGS_CURRENT_BOTTOM_00120', 'WGS_CURRENT_BOTTOM_00121', 'WGS_CURRENT_BOTTOM_00122', 'WGS_CURRENT_BOTTOM_00123', 'WGS_CURRENT_BOTTOM_00124', 'WGS_CURRENT_BOTTOM_00125', 'WGS_CURRENT_BOTTOM_00126', 'WGS_CURRENT_BOTTOM_00127', 'WGS_CURRENT_BOTTOM_00128', 'WGS_CURRENT_BOTTOM_00129', 'WGS_CURRENT_BOTTOM_00130', 'WGS_CURRENT_BOTTOM_00131', 'WGS_CURRENT_BOTTOM_00132', 'WGS_CURRENT_BOTTOM_00133', 'WGS_CURRENT_BOTTOM_00134', 'WGS_CURRENT_BOTTOM_00135', 'WGS_CURRENT_BOTTOM_00136', 'WGS_CURRENT_BOTTOM_00137', 'WGS_CURRENT_BOTTOM_00138', 'WGS_CURRENT_BOTTOM_00139', 'WGS_CURRENT_BOTTOM_00140', 'WGS_CURRENT_BOTTOM_00141', 'WGS_CURRENT_BOTTOM_00142', 'WGS_CURRENT_BOTTOM_00143', 'WGS_CURRENT_BOTTOM_00144', 'WGS_CURRENT_BOTTOM_00145', 'WGS_CURRENT_BOTTOM_00146', 'WGS_CURRENT_BOTTOM_00147', 'WGS_CURRENT_BOTTOM_00148', 'WGS_CURRENT_BOTTOM_00149', 'WGS_CURRENT_BOTTOM_00150', 'WGS_CURRENT_BOTTOM_00151', 'WGS_CURRENT_BOTTOM_00152', 'WGS_CURRENT_BOTTOM_00153', 'WGS_CURRENT_BOTTOM_00154', 'WGS_CURRENT_BOTTOM_00155', 'WGS_CURRENT_BOTTOM_00156', 'WGS_CURRENT_BOTTOM_00157', 'WGS_CURRENT_BOTTOM_00158', 'WGS_CURRENT_BOTTOM_00159', 'WGS_CURRENT_BOTTOM_00160', 'WGS_CURRENT_BOTTOM_00161', 'WGS_CURRENT_BOTTOM_00162', 'WGS_CURRENT_BOTTOM_00163', 'WGS_CURRENT_BOTTOM_00164', 'WGS_CURRENT_BOTTOM_00165', 'WGS_CURRENT_BOTTOM_00166', 'WGS_CURRENT_BOTTOM_00167', 'WGS_CURRENT_BOTTOM_00168', 'WGS_CURRENT_BOTTOM_00169', 'WGS_CURRENT_BOTTOM_00170', 'WGS_CURRENT_BOTTOM_00171', 'WGS_CURRENT_BOTTOM_00172', 'WGS_CURRENT_BOTTOM_00173', 'WGS_CURRENT_BOTTOM_00174', 'WGS_CURRENT_BOTTOM_00175', 'WGS_CURRENT_BOTTOM_00176', 'WGS_CURRENT_BOTTOM_00177', 'WGS_CURRENT_BOTTOM_00178']
+generated_objects = ['WGS_CURRENT_TOP_00000', 'WGS_CURRENT_TOP_00001', 'WGS_CURRENT_TOP_00002', 'WGS_CURRENT_TOP_00003', 'WGS_CURRENT_TOP_00004', 'WGS_CURRENT_TOP_00005', 'WGS_CURRENT_TOP_00006', 'WGS_CURRENT_TOP_00007', 'WGS_CURRENT_TOP_00008', 'WGS_CURRENT_TOP_00009', 'WGS_CURRENT_TOP_00010', 'WGS_CURRENT_TOP_00011', 'WGS_CURRENT_TOP_00012', 'WGS_CURRENT_TOP_00013', 'WGS_CURRENT_TOP_00014', 'WGS_CURRENT_TOP_00015', 'WGS_CURRENT_TOP_00016', 'WGS_CURRENT_TOP_00017', 'WGS_CURRENT_TOP_00018', 'WGS_CURRENT_TOP_00019', 'WGS_CURRENT_TOP_00020', 'WGS_CURRENT_TOP_00021', 'WGS_CURRENT_TOP_00022', 'WGS_CURRENT_TOP_00023', 'WGS_CURRENT_TOP_00024', 'WGS_CURRENT_TOP_00025', 'WGS_CURRENT_TOP_00026', 'WGS_CURRENT_TOP_00027', 'WGS_CURRENT_TOP_00028', 'WGS_CURRENT_TOP_00029', 'WGS_CURRENT_TOP_00030', 'WGS_CURRENT_TOP_00031', 'WGS_CURRENT_TOP_00032', 'WGS_CURRENT_TOP_00033', 'WGS_CURRENT_TOP_00034', 'WGS_CURRENT_TOP_00035', 'WGS_CURRENT_TOP_00036', 'WGS_CURRENT_TOP_00037', 'WGS_CURRENT_TOP_00038', 'WGS_CURRENT_TOP_00039', 'WGS_CURRENT_TOP_00040', 'WGS_CURRENT_TOP_00041', 'WGS_CURRENT_TOP_00042', 'WGS_CURRENT_TOP_00043', 'WGS_CURRENT_TOP_00044', 'WGS_CURRENT_TOP_00045', 'WGS_CURRENT_TOP_00046', 'WGS_CURRENT_TOP_00047', 'WGS_CURRENT_TOP_00048', 'WGS_CURRENT_TOP_00049', 'WGS_CURRENT_TOP_00050', 'WGS_CURRENT_TOP_00051', 'WGS_CURRENT_TOP_00052', 'WGS_CURRENT_TOP_00053', 'WGS_CURRENT_TOP_00054', 'WGS_CURRENT_TOP_00055', 'WGS_CURRENT_TOP_00056', 'WGS_CURRENT_TOP_00057', 'WGS_CURRENT_TOP_00058', 'WGS_CURRENT_TOP_00059', 'WGS_CURRENT_TOP_00060', 'WGS_CURRENT_TOP_00061', 'WGS_CURRENT_TOP_00062', 'WGS_CURRENT_TOP_00063', 'WGS_CURRENT_TOP_00064', 'WGS_CURRENT_BOTTOM_00000', 'WGS_CURRENT_BOTTOM_00001', 'WGS_CURRENT_BOTTOM_00002', 'WGS_CURRENT_BOTTOM_00003', 'WGS_CURRENT_BOTTOM_00004', 'WGS_CURRENT_BOTTOM_00005', 'WGS_CURRENT_BOTTOM_00006', 'WGS_CURRENT_BOTTOM_00007', 'WGS_CURRENT_BOTTOM_00008', 'WGS_CURRENT_BOTTOM_00009', 'WGS_CURRENT_BOTTOM_00010', 'WGS_CURRENT_BOTTOM_00011', 'WGS_CURRENT_BOTTOM_00012', 'WGS_CURRENT_BOTTOM_00013', 'WGS_CURRENT_BOTTOM_00014', 'WGS_CURRENT_BOTTOM_00015', 'WGS_CURRENT_BOTTOM_00016', 'WGS_CURRENT_BOTTOM_00017', 'WGS_CURRENT_BOTTOM_00018', 'WGS_CURRENT_BOTTOM_00019', 'WGS_CURRENT_BOTTOM_00020', 'WGS_CURRENT_BOTTOM_00021', 'WGS_CURRENT_BOTTOM_00022', 'WGS_CURRENT_BOTTOM_00023', 'WGS_CURRENT_BOTTOM_00024', 'WGS_CURRENT_BOTTOM_00025', 'WGS_CURRENT_BOTTOM_00026', 'WGS_CURRENT_BOTTOM_00027', 'WGS_CURRENT_BOTTOM_00028', 'WGS_CURRENT_BOTTOM_00029', 'WGS_CURRENT_BOTTOM_00030', 'WGS_CURRENT_BOTTOM_00031', 'WGS_CURRENT_BOTTOM_00032', 'WGS_CURRENT_BOTTOM_00033', 'WGS_CURRENT_BOTTOM_00034', 'WGS_CURRENT_BOTTOM_00035', 'WGS_CURRENT_BOTTOM_00036', 'WGS_CURRENT_BOTTOM_00037', 'WGS_CURRENT_BOTTOM_00038', 'WGS_CURRENT_BOTTOM_00039', 'WGS_CURRENT_BOTTOM_00040', 'WGS_CURRENT_BOTTOM_00041', 'WGS_CURRENT_BOTTOM_00042', 'WGS_CURRENT_BOTTOM_00043', 'WGS_CURRENT_BOTTOM_00044', 'WGS_CURRENT_BOTTOM_00045', 'WGS_CURRENT_BOTTOM_00046', 'WGS_CURRENT_BOTTOM_00047', 'WGS_CURRENT_BOTTOM_00048', 'WGS_CURRENT_BOTTOM_00049', 'WGS_CURRENT_BOTTOM_00050', 'WGS_CURRENT_BOTTOM_00051', 'WGS_CURRENT_BOTTOM_00052', 'WGS_CURRENT_BOTTOM_00053', 'WGS_CURRENT_BOTTOM_00054', 'WGS_CURRENT_BOTTOM_00055', 'WGS_CURRENT_BOTTOM_00056', 'WGS_CURRENT_BOTTOM_00057', 'WGS_CURRENT_BOTTOM_00058', 'WGS_CURRENT_BOTTOM_00059', 'WGS_CURRENT_BOTTOM_00060', 'WGS_CURRENT_BOTTOM_00061', 'WGS_CURRENT_BOTTOM_00062', 'WGS_CURRENT_BOTTOM_00063', 'WGS_CURRENT_BOTTOM_00064', 'WGS_CURRENT_BOTTOM_00065', 'WGS_CURRENT_BOTTOM_00066', 'WGS_CURRENT_BOTTOM_00067', 'WGS_CURRENT_BOTTOM_00068', 'WGS_CURRENT_BOTTOM_00069', 'WGS_CURRENT_BOTTOM_00070', 'WGS_CURRENT_BOTTOM_00071', 'WGS_CURRENT_BOTTOM_00072', 'WGS_CURRENT_BOTTOM_00073', 'WGS_CURRENT_BOTTOM_00074', 'WGS_CURRENT_BOTTOM_00075', 'WGS_CURRENT_BOTTOM_00076', 'WGS_CURRENT_BOTTOM_00077', 'WGS_CURRENT_BOTTOM_00078', 'WGS_CURRENT_BOTTOM_00079', 'WGS_CURRENT_BOTTOM_00080', 'WGS_CURRENT_BOTTOM_00081', 'WGS_CURRENT_BOTTOM_00082', 'WGS_CURRENT_BOTTOM_00083', 'WGS_CURRENT_BOTTOM_00084', 'WGS_CURRENT_BOTTOM_00085', 'WGS_CURRENT_BOTTOM_00086', 'WGS_CURRENT_BOTTOM_00087', 'WGS_CURRENT_BOTTOM_00088', 'WGS_CURRENT_BOTTOM_00089', 'WGS_CURRENT_BOTTOM_00090', 'WGS_CURRENT_BOTTOM_00091', 'WGS_CURRENT_BOTTOM_00092', 'WGS_CURRENT_BOTTOM_00093', 'WGS_CURRENT_BOTTOM_00094', 'WGS_CURRENT_BOTTOM_00095', 'WGS_CURRENT_BOTTOM_00096', 'WGS_CURRENT_BOTTOM_00097', 'WGS_CURRENT_BOTTOM_00098', 'WGS_CURRENT_BOTTOM_00099', 'WGS_CURRENT_BOTTOM_00100', 'WGS_CURRENT_BOTTOM_00101', 'WGS_CURRENT_BOTTOM_00102', 'WGS_CURRENT_BOTTOM_00103', 'WGS_CURRENT_BOTTOM_00104', 'WGS_CURRENT_BOTTOM_00105', 'WGS_CURRENT_BOTTOM_00106', 'WGS_CURRENT_BOTTOM_00107', 'WGS_CURRENT_BOTTOM_00108', 'WGS_CURRENT_BOTTOM_00109', 'WGS_CURRENT_BOTTOM_00110', 'WGS_CURRENT_BOTTOM_00111', 'WGS_CURRENT_BOTTOM_00112', 'WGS_CURRENT_BOTTOM_00113', 'WGS_CURRENT_BOTTOM_00114', 'WGS_CURRENT_BOTTOM_00115', 'WGS_CURRENT_BOTTOM_00116', 'WGS_CURRENT_BOTTOM_00117', 'WGS_CURRENT_BOTTOM_00118', 'WGS_CURRENT_BOTTOM_00119', 'WGS_CURRENT_BOTTOM_00120', 'WGS_CURRENT_BOTTOM_00121', 'WGS_CURRENT_BOTTOM_00122', 'WGS_CURRENT_BOTTOM_00123', 'WGS_CURRENT_BOTTOM_00124', 'WGS_CURRENT_BOTTOM_00125', 'WGS_CURRENT_BOTTOM_00126', 'WGS_CURRENT_BOTTOM_00127', 'WGS_CURRENT_BOTTOM_00128', 'WGS_CURRENT_BOTTOM_00129', 'WGS_CURRENT_BOTTOM_00130', 'WGS_CURRENT_BOTTOM_00131', 'WGS_CURRENT_BOTTOM_00132', 'WGS_CURRENT_BOTTOM_00133', 'WGS_CURRENT_BOTTOM_00134', 'WGS_CURRENT_BOTTOM_00135', 'WGS_CURRENT_BOTTOM_00136', 'WGS_CURRENT_BOTTOM_00137', 'WGS_CURRENT_BOTTOM_00138', 'WGS_CURRENT_BOTTOM_00139', 'WGS_CURRENT_BOTTOM_00140', 'WGS_CURRENT_BOTTOM_00141', 'WGS_CURRENT_BOTTOM_00142', 'WGS_CURRENT_BOTTOM_00143', 'WGS_CURRENT_BOTTOM_00144', 'WGS_CURRENT_BOTTOM_00145', 'WGS_CURRENT_BOTTOM_00146', 'WGS_CURRENT_BOTTOM_00147', 'WGS_CURRENT_BOTTOM_00148', 'WGS_CURRENT_BOTTOM_00149', 'WGS_CURRENT_BOTTOM_00150', 'WGS_CURRENT_BOTTOM_00151', 'WGS_CURRENT_BOTTOM_00152', 'WGS_CURRENT_BOTTOM_00153', 'WGS_CURRENT_BOTTOM_00154', 'WGS_CURRENT_BOTTOM_00155', 'WGS_CURRENT_BOTTOM_00156']
 
-output_directory = 'C:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output'
-automation_log_path = 'C:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\automation_log.txt'
-error_log_path = 'C:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\hfss_error.txt'
-completion_file_path = 'C:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\hfss_complete.txt'
+output_directory = 'c:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output'
+automation_log_path = 'c:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\automation_log.txt'
+error_log_path = 'c:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\hfss_error.txt'
+completion_file_path = 'c:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\hfss_complete.txt'
 
 if not os.path.isdir(output_directory):
     os.makedirs(output_directory)
@@ -7516,7 +6704,7 @@ try:
 
     oReportSetup.ExportToFile(
         'Terminal S Parameter Plot1',
-        'C:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\s11_export.csv',
+        'c:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\s11_export.csv',
         False
     )
 
@@ -7533,7 +6721,7 @@ try:
 
     oReportSetup.ExportToFile(
         'Gain Plot1',
-        'C:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\gain_export.csv',
+        'c:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\gain_export.csv',
         False
     )
 
@@ -7544,14 +6732,14 @@ try:
     # -----------------------------------------------------
 
     if not os.path.exists(
-        'C:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\s11_export.csv'
+        'c:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\s11_export.csv'
     ):
         raise Exception(
             "S11 CSV does not exist after export."
         )
 
     if not os.path.exists(
-        'C:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\gain_export.csv'
+        'c:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\gain_export.csv'
     ):
         raise Exception(
             "Gain CSV does not exist after export."
@@ -7613,74 +6801,5 @@ finally:
             + str(close_exc)
         )
 
-# ---------------------------------------------------------
-# Automatic HFSS simulation and CSV export
-# ---------------------------------------------------------
-
-generated_objects = ['WGS_CURRENT_TOP_00000', 'WGS_CURRENT_TOP_00001', 'WGS_CURRENT_TOP_00002', 'WGS_CURRENT_TOP_00003', 'WGS_CURRENT_TOP_00004', 'WGS_CURRENT_TOP_00005', 'WGS_CURRENT_TOP_00006', 'WGS_CURRENT_TOP_00007', 'WGS_CURRENT_TOP_00008', 'WGS_CURRENT_TOP_00009', 'WGS_CURRENT_TOP_00010', 'WGS_CURRENT_TOP_00011', 'WGS_CURRENT_TOP_00012', 'WGS_CURRENT_TOP_00013', 'WGS_CURRENT_TOP_00014', 'WGS_CURRENT_TOP_00015', 'WGS_CURRENT_TOP_00016', 'WGS_CURRENT_TOP_00017', 'WGS_CURRENT_TOP_00018', 'WGS_CURRENT_TOP_00019', 'WGS_CURRENT_TOP_00020', 'WGS_CURRENT_TOP_00021', 'WGS_CURRENT_TOP_00022', 'WGS_CURRENT_TOP_00023', 'WGS_CURRENT_TOP_00024', 'WGS_CURRENT_TOP_00025', 'WGS_CURRENT_TOP_00026', 'WGS_CURRENT_TOP_00027', 'WGS_CURRENT_TOP_00028', 'WGS_CURRENT_TOP_00029', 'WGS_CURRENT_TOP_00030', 'WGS_CURRENT_TOP_00031', 'WGS_CURRENT_TOP_00032', 'WGS_CURRENT_TOP_00033', 'WGS_CURRENT_TOP_00034', 'WGS_CURRENT_TOP_00035', 'WGS_CURRENT_TOP_00036', 'WGS_CURRENT_TOP_00037', 'WGS_CURRENT_TOP_00038', 'WGS_CURRENT_TOP_00039', 'WGS_CURRENT_TOP_00040', 'WGS_CURRENT_TOP_00041', 'WGS_CURRENT_TOP_00042', 'WGS_CURRENT_TOP_00043', 'WGS_CURRENT_TOP_00044', 'WGS_CURRENT_TOP_00045', 'WGS_CURRENT_TOP_00046', 'WGS_CURRENT_TOP_00047', 'WGS_CURRENT_TOP_00048', 'WGS_CURRENT_TOP_00049', 'WGS_CURRENT_TOP_00050', 'WGS_CURRENT_TOP_00051', 'WGS_CURRENT_TOP_00052', 'WGS_CURRENT_TOP_00053', 'WGS_CURRENT_TOP_00054', 'WGS_CURRENT_TOP_00055', 'WGS_CURRENT_TOP_00056', 'WGS_CURRENT_TOP_00057', 'WGS_CURRENT_TOP_00058', 'WGS_CURRENT_TOP_00059', 'WGS_CURRENT_TOP_00060', 'WGS_CURRENT_TOP_00061', 'WGS_CURRENT_TOP_00062', 'WGS_CURRENT_TOP_00063', 'WGS_CURRENT_TOP_00064', 'WGS_CURRENT_TOP_00065', 'WGS_CURRENT_TOP_00066', 'WGS_CURRENT_TOP_00067', 'WGS_CURRENT_TOP_00068', 'WGS_CURRENT_TOP_00069', 'WGS_CURRENT_TOP_00070', 'WGS_CURRENT_BOTTOM_00000', 'WGS_CURRENT_BOTTOM_00001', 'WGS_CURRENT_BOTTOM_00002', 'WGS_CURRENT_BOTTOM_00003', 'WGS_CURRENT_BOTTOM_00004', 'WGS_CURRENT_BOTTOM_00005', 'WGS_CURRENT_BOTTOM_00006', 'WGS_CURRENT_BOTTOM_00007', 'WGS_CURRENT_BOTTOM_00008', 'WGS_CURRENT_BOTTOM_00009', 'WGS_CURRENT_BOTTOM_00010', 'WGS_CURRENT_BOTTOM_00011', 'WGS_CURRENT_BOTTOM_00012', 'WGS_CURRENT_BOTTOM_00013', 'WGS_CURRENT_BOTTOM_00014', 'WGS_CURRENT_BOTTOM_00015', 'WGS_CURRENT_BOTTOM_00016', 'WGS_CURRENT_BOTTOM_00017', 'WGS_CURRENT_BOTTOM_00018', 'WGS_CURRENT_BOTTOM_00019', 'WGS_CURRENT_BOTTOM_00020', 'WGS_CURRENT_BOTTOM_00021', 'WGS_CURRENT_BOTTOM_00022', 'WGS_CURRENT_BOTTOM_00023', 'WGS_CURRENT_BOTTOM_00024', 'WGS_CURRENT_BOTTOM_00025', 'WGS_CURRENT_BOTTOM_00026', 'WGS_CURRENT_BOTTOM_00027', 'WGS_CURRENT_BOTTOM_00028', 'WGS_CURRENT_BOTTOM_00029', 'WGS_CURRENT_BOTTOM_00030', 'WGS_CURRENT_BOTTOM_00031', 'WGS_CURRENT_BOTTOM_00032', 'WGS_CURRENT_BOTTOM_00033', 'WGS_CURRENT_BOTTOM_00034', 'WGS_CURRENT_BOTTOM_00035', 'WGS_CURRENT_BOTTOM_00036', 'WGS_CURRENT_BOTTOM_00037', 'WGS_CURRENT_BOTTOM_00038', 'WGS_CURRENT_BOTTOM_00039', 'WGS_CURRENT_BOTTOM_00040', 'WGS_CURRENT_BOTTOM_00041', 'WGS_CURRENT_BOTTOM_00042', 'WGS_CURRENT_BOTTOM_00043', 'WGS_CURRENT_BOTTOM_00044', 'WGS_CURRENT_BOTTOM_00045', 'WGS_CURRENT_BOTTOM_00046', 'WGS_CURRENT_BOTTOM_00047', 'WGS_CURRENT_BOTTOM_00048', 'WGS_CURRENT_BOTTOM_00049', 'WGS_CURRENT_BOTTOM_00050', 'WGS_CURRENT_BOTTOM_00051', 'WGS_CURRENT_BOTTOM_00052', 'WGS_CURRENT_BOTTOM_00053', 'WGS_CURRENT_BOTTOM_00054', 'WGS_CURRENT_BOTTOM_00055', 'WGS_CURRENT_BOTTOM_00056', 'WGS_CURRENT_BOTTOM_00057', 'WGS_CURRENT_BOTTOM_00058', 'WGS_CURRENT_BOTTOM_00059', 'WGS_CURRENT_BOTTOM_00060', 'WGS_CURRENT_BOTTOM_00061', 'WGS_CURRENT_BOTTOM_00062', 'WGS_CURRENT_BOTTOM_00063', 'WGS_CURRENT_BOTTOM_00064', 'WGS_CURRENT_BOTTOM_00065', 'WGS_CURRENT_BOTTOM_00066', 'WGS_CURRENT_BOTTOM_00067', 'WGS_CURRENT_BOTTOM_00068', 'WGS_CURRENT_BOTTOM_00069', 'WGS_CURRENT_BOTTOM_00070', 'WGS_CURRENT_BOTTOM_00071', 'WGS_CURRENT_BOTTOM_00072', 'WGS_CURRENT_BOTTOM_00073', 'WGS_CURRENT_BOTTOM_00074', 'WGS_CURRENT_BOTTOM_00075', 'WGS_CURRENT_BOTTOM_00076', 'WGS_CURRENT_BOTTOM_00077', 'WGS_CURRENT_BOTTOM_00078', 'WGS_CURRENT_BOTTOM_00079', 'WGS_CURRENT_BOTTOM_00080', 'WGS_CURRENT_BOTTOM_00081', 'WGS_CURRENT_BOTTOM_00082', 'WGS_CURRENT_BOTTOM_00083', 'WGS_CURRENT_BOTTOM_00084', 'WGS_CURRENT_BOTTOM_00085', 'WGS_CURRENT_BOTTOM_00086', 'WGS_CURRENT_BOTTOM_00087', 'WGS_CURRENT_BOTTOM_00088', 'WGS_CURRENT_BOTTOM_00089', 'WGS_CURRENT_BOTTOM_00090', 'WGS_CURRENT_BOTTOM_00091', 'WGS_CURRENT_BOTTOM_00092', 'WGS_CURRENT_BOTTOM_00093', 'WGS_CURRENT_BOTTOM_00094', 'WGS_CURRENT_BOTTOM_00095', 'WGS_CURRENT_BOTTOM_00096', 'WGS_CURRENT_BOTTOM_00097', 'WGS_CURRENT_BOTTOM_00098', 'WGS_CURRENT_BOTTOM_00099', 'WGS_CURRENT_BOTTOM_00100', 'WGS_CURRENT_BOTTOM_00101', 'WGS_CURRENT_BOTTOM_00102', 'WGS_CURRENT_BOTTOM_00103', 'WGS_CURRENT_BOTTOM_00104', 'WGS_CURRENT_BOTTOM_00105', 'WGS_CURRENT_BOTTOM_00106', 'WGS_CURRENT_BOTTOM_00107', 'WGS_CURRENT_BOTTOM_00108', 'WGS_CURRENT_BOTTOM_00109', 'WGS_CURRENT_BOTTOM_00110', 'WGS_CURRENT_BOTTOM_00111', 'WGS_CURRENT_BOTTOM_00112', 'WGS_CURRENT_BOTTOM_00113', 'WGS_CURRENT_BOTTOM_00114', 'WGS_CURRENT_BOTTOM_00115', 'WGS_CURRENT_BOTTOM_00116', 'WGS_CURRENT_BOTTOM_00117', 'WGS_CURRENT_BOTTOM_00118', 'WGS_CURRENT_BOTTOM_00119', 'WGS_CURRENT_BOTTOM_00120', 'WGS_CURRENT_BOTTOM_00121', 'WGS_CURRENT_BOTTOM_00122', 'WGS_CURRENT_BOTTOM_00123', 'WGS_CURRENT_BOTTOM_00124', 'WGS_CURRENT_BOTTOM_00125', 'WGS_CURRENT_BOTTOM_00126', 'WGS_CURRENT_BOTTOM_00127', 'WGS_CURRENT_BOTTOM_00128', 'WGS_CURRENT_BOTTOM_00129', 'WGS_CURRENT_BOTTOM_00130', 'WGS_CURRENT_BOTTOM_00131', 'WGS_CURRENT_BOTTOM_00132', 'WGS_CURRENT_BOTTOM_00133', 'WGS_CURRENT_BOTTOM_00134', 'WGS_CURRENT_BOTTOM_00135', 'WGS_CURRENT_BOTTOM_00136', 'WGS_CURRENT_BOTTOM_00137', 'WGS_CURRENT_BOTTOM_00138', 'WGS_CURRENT_BOTTOM_00139', 'WGS_CURRENT_BOTTOM_00140', 'WGS_CURRENT_BOTTOM_00141', 'WGS_CURRENT_BOTTOM_00142', 'WGS_CURRENT_BOTTOM_00143', 'WGS_CURRENT_BOTTOM_00144', 'WGS_CURRENT_BOTTOM_00145', 'WGS_CURRENT_BOTTOM_00146', 'WGS_CURRENT_BOTTOM_00147', 'WGS_CURRENT_BOTTOM_00148', 'WGS_CURRENT_BOTTOM_00149', 'WGS_CURRENT_BOTTOM_00150', 'WGS_CURRENT_BOTTOM_00151', 'WGS_CURRENT_BOTTOM_00152', 'WGS_CURRENT_BOTTOM_00153', 'WGS_CURRENT_BOTTOM_00154', 'WGS_CURRENT_BOTTOM_00155', 'WGS_CURRENT_BOTTOM_00156', 'WGS_CURRENT_BOTTOM_00157', 'WGS_CURRENT_BOTTOM_00158', 'WGS_CURRENT_BOTTOM_00159', 'WGS_CURRENT_BOTTOM_00160', 'WGS_CURRENT_BOTTOM_00161', 'WGS_CURRENT_BOTTOM_00162', 'WGS_CURRENT_BOTTOM_00163', 'WGS_CURRENT_BOTTOM_00164', 'WGS_CURRENT_BOTTOM_00165', 'WGS_CURRENT_BOTTOM_00166', 'WGS_CURRENT_BOTTOM_00167', 'WGS_CURRENT_BOTTOM_00168', 'WGS_CURRENT_BOTTOM_00169', 'WGS_CURRENT_BOTTOM_00170', 'WGS_CURRENT_BOTTOM_00171', 'WGS_CURRENT_BOTTOM_00172', 'WGS_CURRENT_BOTTOM_00173', 'WGS_CURRENT_BOTTOM_00174', 'WGS_CURRENT_BOTTOM_00175', 'WGS_CURRENT_BOTTOM_00176', 'WGS_CURRENT_BOTTOM_00177', 'WGS_CURRENT_BOTTOM_00178']
-
-print(
-    "Generated conductor object count:",
-    len(generated_objects)
-)
-
-# Save the candidate geometry before solving.
-oProject.Save()
-
-print("Starting HFSS analysis...")
-
-oDesign.AnalyzeAll()
-
-print("HFSS analysis completed.")
-
-
-# ---------------------------------------------------------
-# Export the existing HFSS reports
-# ---------------------------------------------------------
-
-oReportSetup = oDesign.GetModule(
-    "ReportSetup"
-)
-
-print("Exporting S11 report...")
-
-oReportSetup.ExportToFile(
-    'Terminal S Parameter Plot1',
-    'C:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\s11_export.csv',
-    False
-)
-
-print("Exporting gain report...")
-
-oReportSetup.ExportToFile(
-    'Gain Plot1',
-    'C:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\gain_export.csv',
-    False
-)
-
-print("S11 CSV:")
-print('C:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\s11_export.csv')
-
-print("Gain CSV:")
-print('C:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\gain_export.csv')
-
-
-# ---------------------------------------------------------
-# Write a completion marker
-# ---------------------------------------------------------
-
-with open(
-    'C:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\ansys_output\\hfss_complete.txt',
-    "w"
-) as completion_file:
-    completion_file.write(
-        "HFSS simulation and CSV export completed."
-    )
-
-oProject.Save()
-
-print("Automatic candidate simulation completed.")
-
-oDesktop.QuitApplication()
 
 

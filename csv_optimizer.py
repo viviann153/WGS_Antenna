@@ -1,10 +1,13 @@
 import os
 import pickle
 import shutil
-import subprocess
 import time
-
+import json
+import subprocess
+import traceback
+import numpy as np
 import ansys_config as ansys_cfg
+import base_antenna_config as base_cfg
 
 from optimization_controller import (
     create_optimizer,
@@ -41,6 +44,29 @@ STATE_FILE = os.path.join(
     "optimizer_state.pkl",
 )
 
+N_PARTICLES = 10
+N_GENERATIONS = 6
+RANDOM_SEED = 6
+
+HISTORY_FILE = os.path.join(
+    CURRENT_FOLDER,
+    "optimization_history.jsonl",
+)
+
+GEOMETRY_CACHE_FILE = os.path.join(
+    CURRENT_FOLDER,
+    "geometry_cache.json",
+)
+
+BEST_RESULTS_DIR = os.path.join(
+    CURRENT_FOLDER,
+    "best_result",
+)
+
+os.makedirs(
+    BEST_RESULTS_DIR,
+    exist_ok=True,
+)
 
 # ---------------------------------------------------------
 # HFSS output paths
@@ -52,7 +78,73 @@ S11_CSV_PATH = ansys_cfg.EXPORT_CSV
 GAIN_CSV_PATH = ansys_cfg.EXPORT_GAIN_CSV
 DONE_FILE = ansys_cfg.DONE_FILE
 
+def _json_default(value):
+    if isinstance(
+        value,
+        np.generic,
+    ):
+        return value.item()
 
+    if isinstance(
+        value,
+        np.ndarray,
+    ):
+        return value.tolist()
+
+    return str(value)
+
+
+def load_geometry_cache():
+    if not os.path.exists(
+        GEOMETRY_CACHE_FILE
+    ):
+        return {}
+
+    with open(
+        GEOMETRY_CACHE_FILE,
+        "r",
+        encoding="utf-8",
+    ) as file:
+        return json.load(file)
+
+
+def save_geometry_cache(cache):
+    temporary_path = (
+        GEOMETRY_CACHE_FILE
+        + ".tmp"
+    )
+
+    with open(
+        temporary_path,
+        "w",
+        encoding="utf-8",
+    ) as file:
+        json.dump(
+            cache,
+            file,
+            indent=2,
+            default=_json_default,
+        )
+
+    os.replace(
+        temporary_path,
+        GEOMETRY_CACHE_FILE,
+    )
+
+
+def append_history(record):
+    with open(
+        HISTORY_FILE,
+        "a",
+        encoding="utf-8",
+    ) as file:
+        file.write(
+            json.dumps(
+                record,
+                default=_json_default,
+            )
+            + "\n"
+        )
 # ---------------------------------------------------------
 # Create required folders
 # ---------------------------------------------------------
@@ -83,13 +175,6 @@ for output_path in (
         )
 
 
-# Use two particles for the first automatic test.
-N_PARTICLES = 2
-
-# Run one complete generation for the first test.
-N_GENERATIONS = 1
-
-
 def save_state(
     optimizer,
     particle_index,
@@ -112,7 +197,8 @@ def load_state():
     if not os.path.exists(STATE_FILE):
         optimizer = create_optimizer(
             n_particles=N_PARTICLES,
-            seed=2,
+            seed=RANDOM_SEED,
+            max_generations=N_GENERATIONS,
         )
 
         return (
@@ -133,33 +219,169 @@ def load_state():
     )
 
 
-def print_score(stats, optimizer_score):
-    print("Optimizer score:", optimizer_score)
-    print("Best S11:", stats["best_s11_db"], "dB")
+def print_score(
+    stats,
+    optimizer_score,
+):
+    print(
+        "Optimizer score:",
+        optimizer_score,
+    )
+
+    if stats.get("failed", False):
+        print(
+            "HFSS candidate failed:",
+            stats.get("error"),
+        )
+        return
+
+    print(
+        "Best S11:",
+        stats["best_s11_db"],
+        "dB",
+    )
+
     print(
         "Best S11 frequency:",
-        stats["best_s11_frequency_ghz"],
+        stats[
+            "best_s11_frequency_ghz"
+        ],
         "GHz",
     )
-    print("Best gain:", stats["best_gain_db"], "dBi")
+
+    print(
+        "Best gain:",
+        stats["best_gain_db"],
+        "dBi",
+    )
+
     print(
         "Best gain frequency:",
-        stats["best_gain_frequency_ghz"],
+        stats[
+            "best_gain_frequency_ghz"
+        ],
         "GHz",
     )
-    print("Delta f:", stats["delta_f_ghz"], "GHz")
-    print("S11 component:", stats["s11_score"])
-    print("Gain component:", stats["gain_score"])
+
+    print(
+        "S11 component:",
+        stats["s11_score"],
+    )
+
+    print(
+        "Gain component:",
+        stats["gain_score"],
+    )
+
     print(
         "Alignment component:",
         stats["delta_f_score"],
     )
-    print("Positive band score:", stats["band_score"])
 
+    print(
+        "Target-frequency component:",
+        stats["target_frequency_score"],
+    )
+
+    print(
+        "S11 target component:",
+        stats["s11_target_score"],
+    )
+
+    print(
+        "Gain target component:",
+        stats["gain_target_score"],
+    )
+
+    print(
+        "Metal coverage fraction:",
+        stats["combined_metal_fraction"],
+    )
+
+    print(
+        "Cells changed during repair:",
+        stats["repair_changed_count"],
+    )
+
+    print(
+        "Repair penalty:",
+        stats["repair_penalty"],
+    )
+
+    print(
+        "Positive combined score:",
+        stats["band_score"],
+    )
+
+def save_best_artifacts(
+    optimizer,
+    generation_number,
+):
+    best_vector, best_score = (
+        optimizer.best()
+    )
+
+    vector_path = os.path.join(
+        BEST_RESULTS_DIR,
+        "best_design.npy",
+    )
+
+    np.save(
+        vector_path,
+        best_vector,
+    )
+
+    best_script_path = os.path.join(
+        BEST_RESULTS_DIR,
+        "best_candidate.py",
+    )
+
+    (
+        _,
+        geometry_stats,
+    ) = export_design_vector_to_hfss(
+        best_vector,
+        filename=best_script_path,
+        object_prefix="WGS_BEST",
+        return_metadata=True,
+    )
+
+    summary = {
+        "generation_saved": (
+            generation_number
+        ),
+        "optimizer_score": (
+            best_score
+        ),
+        "score_version": (
+            base_cfg.SCORE_VERSION
+        ),
+        "geometry": geometry_stats,
+    }
+
+    with open(
+        os.path.join(
+            BEST_RESULTS_DIR,
+            "best_summary.json",
+        ),
+        "w",
+        encoding="utf-8",
+    ) as file:
+        json.dump(
+            summary,
+            file,
+            indent=2,
+            default=_json_default,
+        )
+
+    print(
+        "Saved best design to:",
+        BEST_RESULTS_DIR,
+    )
 
 def run_candidate_in_ansys(
     candidate_script,
-    timeout_seconds=7200,
+    timeout_seconds=3600,
 ):
     """
     Launch HFSS, run one generated candidate, wait for the
@@ -201,11 +423,56 @@ def run_candidate_in_ansys(
 
     start_time = time.time()
 
-    subprocess.run(
-        command,
-        check=True,
-        timeout=timeout_seconds,
+    process = subprocess.Popen(
+        command
     )
+
+    try:
+        return_code = process.wait(
+            timeout=timeout_seconds
+        )
+
+    except subprocess.TimeoutExpired:
+        print()
+        print(
+            "HFSS exceeded the timeout. "
+            "Terminating its process tree."
+        )
+
+        # On Windows, /T terminates the child process tree,
+        # and /F forces termination.
+        subprocess.run(
+            [
+                "taskkill",
+                "/PID",
+                str(process.pid),
+                "/T",
+                "/F",
+            ],
+            check=False,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+
+        try:
+            process.wait(
+                timeout=30
+            )
+        except subprocess.TimeoutExpired:
+            pass
+
+        raise TimeoutError(
+            f"HFSS exceeded the "
+            f"{timeout_seconds}-second timeout "
+            f"for candidate script:\n"
+            f"{candidate_script}"
+        )
+
+    if return_code != 0:
+        raise subprocess.CalledProcessError(
+            return_code,
+            command,
+        )
 
     elapsed = time.time() - start_time
 
@@ -273,10 +540,6 @@ def evaluate_particle(
     generation_number,
     particle_index,
 ):
-    """
-    Export, simulate, archive, and score one particle.
-    """
-
     candidate_id = (
         f"g{generation_number:03d}_"
         f"p{particle_index:03d}"
@@ -302,104 +565,219 @@ def evaluate_particle(
     print("Evaluating:", candidate_id)
     print("=" * 65)
 
-    # -----------------------------------------------------
-    # Generate the archived candidate script
-    # -----------------------------------------------------
-
-    export_design_vector_to_hfss(
+    (
+        candidate_script,
+        geometry_stats,
+    ) = export_design_vector_to_hfss(
         design_vector,
         filename=candidate_script,
         object_prefix="WGS_CURRENT",
+        return_metadata=True,
     )
 
-    # Keep a copy with the convenient current name.
-    shutil.copy2(
-        candidate_script,
-        CURRENT_CANDIDATE_PATH,
-    )
-
-    print("Candidate script:")
-    print(candidate_script)
-
-    # -----------------------------------------------------
-    # Launch HFSS and wait for completion
-    # -----------------------------------------------------
-
-    run_candidate_in_ansys(
-        candidate_script
-    )
-
-    # -----------------------------------------------------
-    # Score the exported simulation data
-    # -----------------------------------------------------
-
-    optimizer_score, stats = score_hfss_csv(
-        S11_CSV_PATH,
-        GAIN_CSV_PATH,
-    )
-
-    # -----------------------------------------------------
-    # Archive this candidate's CSV files
-    # -----------------------------------------------------
-
-    archived_s11 = os.path.join(
+    metadata_path = os.path.join(
         result_folder,
-        "s11_export.csv",
+        "geometry_metadata.json",
     )
 
-    archived_gain = os.path.join(
-        result_folder,
-        "gain_export.csv",
+    with open(
+        metadata_path,
+        "w",
+        encoding="utf-8",
+    ) as file:
+        json.dump(
+            geometry_stats,
+            file,
+            indent=2,
+            default=_json_default,
+        )
+
+    cache = load_geometry_cache()
+
+    cache_key = (
+        f"{ansys_cfg.SCORE_VERSION}:"
+        f"{geometry_stats['geometry_hash']}"
+        if hasattr(
+            ansys_cfg,
+            "SCORE_VERSION",
+        )
+        else (
+            f"{base_cfg.SCORE_VERSION}:"
+            f"{geometry_stats['geometry_hash']}"
+        )
     )
 
-    shutil.copy2(
-        S11_CSV_PATH,
-        archived_s11,
-    )
+    # Do not rerun an identical repaired geometry.
+    if cache_key in cache:
+        cached = cache[cache_key]
 
-    shutil.copy2(
-        GAIN_CSV_PATH,
-        archived_gain,
-    )
+        optimizer_score = float(
+            cached["optimizer_score"]
+        )
 
-    print()
-    print("Optimizer score:", optimizer_score)
-    print(
-        "Best S11:",
-        stats["best_s11_db"],
-        "dB",
-    )
-    print(
-        "Best S11 frequency:",
-        stats["best_s11_frequency_ghz"],
-        "GHz",
-    )
-    print(
-        "Best gain:",
-        stats["best_gain_db"],
-        "dBi",
-    )
-    print(
-        "Best gain frequency:",
-        stats["best_gain_frequency_ghz"],
-        "GHz",
-    )
-    print(
-        "Delta f:",
-        stats["delta_f_ghz"],
-        "GHz",
-    )
-    print(
-        "Positive band score:",
-        stats["band_score"],
-    )
+        stats = dict(
+            cached["stats"]
+        )
 
-    print()
-    print("Archived S11:")
-    print(archived_s11)
+        stats["reused_geometry"] = True
 
-    print("Archived gain:")
-    print(archived_gain)
+        print(
+            "Identical repaired geometry found."
+        )
+        print(
+            "Reusing previous HFSS score:",
+            optimizer_score,
+        )
+
+        append_history(
+            {
+                "candidate_id": candidate_id,
+                "generation": generation_number,
+                "particle": particle_index,
+                "optimizer_score": optimizer_score,
+                "stats": stats,
+                "geometry": geometry_stats,
+                "reused_geometry": True,
+            }
+        )
+
+        return optimizer_score, stats
+
+    last_error = None
+
+    for attempt in range(
+        base_cfg.MAX_HFSS_RETRIES + 1
+    ):
+        try:
+            print(
+                f"HFSS attempt "
+                f"{attempt + 1} of "
+                f"{base_cfg.MAX_HFSS_RETRIES + 1}"
+            )
+
+            run_candidate_in_ansys(
+                candidate_script
+            )
+
+            optimizer_score, stats = (
+                score_hfss_csv(
+                    ansys_cfg.EXPORT_CSV,
+                    ansys_cfg.EXPORT_GAIN_CSV,
+                    geometry_stats,
+                )
+            )
+
+            stats["failed"] = False
+            stats["reused_geometry"] = False
+
+            break
+
+        except Exception as error:
+            last_error = error
+
+            print(
+                "Candidate attempt failed:"
+            )
+            print(error)
+
+            traceback.print_exc()
+
+            if (
+                attempt
+                < base_cfg.MAX_HFSS_RETRIES
+            ):
+                print(
+                    "Waiting thirty seconds "
+                    "before retrying."
+                )
+                time.sleep(30)
+
+    else:
+        optimizer_score = float(
+            base_cfg.FAILED_OPTIMIZER_SCORE
+        )
+
+        stats = {
+            "failed": True,
+            "error": str(last_error),
+            "band_score": None,
+            "geometry_hash": (
+                geometry_stats[
+                    "geometry_hash"
+                ]
+            ),
+            "score_version": (
+                base_cfg.SCORE_VERSION
+            ),
+        }
+
+    # Archive files only when they exist.
+    for source_path, filename in (
+        (
+            ansys_cfg.EXPORT_CSV,
+            "s11_export.csv",
+        ),
+        (
+            ansys_cfg.EXPORT_GAIN_CSV,
+            "gain_export.csv",
+        ),
+    ):
+        if os.path.exists(source_path):
+            shutil.copy2(
+                source_path,
+                os.path.join(
+                    result_folder,
+                    filename,
+                ),
+            )
+
+    result_record = {
+        "candidate_id": candidate_id,
+        "generation": generation_number,
+        "particle": particle_index,
+        "optimizer_score": (
+            optimizer_score
+        ),
+        "stats": stats,
+        "geometry": geometry_stats,
+        "reused_geometry": False,
+    }
+
+    with open(
+        os.path.join(
+            result_folder,
+            "result.json",
+        ),
+        "w",
+        encoding="utf-8",
+    ) as file:
+        json.dump(
+            result_record,
+            file,
+            indent=2,
+            default=_json_default,
+        )
+
+    append_history(result_record)
+
+    if not stats.get(
+        "failed",
+        False,
+    ):
+        cache[cache_key] = {
+            "optimizer_score": (
+                optimizer_score
+            ),
+            "stats": stats,
+            "source_candidate": candidate_id,
+        }
+
+        save_geometry_cache(cache)
+
+    print_score(
+        stats,
+        optimizer_score,
+    )
 
     return optimizer_score, stats
 
@@ -486,9 +864,33 @@ def main():
             print(
                 f"Particle {index}: {score}"
             )
+        generation_best_index = int(
+            np.argmin(generation_scores)
+        )
 
+        generation_best_score = float(
+            generation_scores[
+                generation_best_index
+            ]
+        )
+
+        print()
+        print(
+            "Best particle in this generation:",
+            generation_best_index,
+        )
+
+        print(
+            "Best score in this generation:",
+            generation_best_score,
+        )
         optimizer.tell(
             generation_scores
+        )
+
+        save_best_artifacts(
+            optimizer,
+            generation_number,
         )
 
         best_design, best_score = (
@@ -503,7 +905,7 @@ def main():
         )
 
         print(
-            "Best optimizer score:",
+            "Global best optimizer score:",
             best_score,
         )
 

@@ -1,0 +1,80 @@
+{
+  "candidate_id": "g003_p008",
+  "generation": 3,
+  "particle": 8,
+  "optimizer_score": -1.9019744912689993,
+  "stats": {
+    "best_s11_db": -5.27449324334932,
+    "best_s11_frequency_ghz": 2.3025,
+    "best_gain_db": -13.7907774337435,
+    "best_gain_frequency_ghz": 2.4,
+    "delta_f_ghz": 0.0974999999999997,
+    "s11_score": 0.18299549556621328,
+    "gain_score": 4.483689026502599,
+    "delta_f_score": 0.22314914776966938,
+    "band_score": 2.6089658502635005,
+    "rf_band_score_before_geometry": 1.911303638381459,
+    "target_frequency_ghz": 2.4,
+    "target_frequency_error_ghz": 0.06824999999999978,
+    "s11_target_error_ghz": 0.0974999999999997,
+    "gain_target_error_ghz": 0.0,
+    "s11_target_score": 3.8649938583446652,
+    "gain_target_score": 10.0,
+    "target_frequency_score": 5.705495700841265,
+    "combined_metal_fraction": 0.5783456624075319,
+    "transparency_fraction": 0.42165433759246806,
+    "transparency_score": 4.21654337592468,
+    "repair_changed_count": 180,
+    "repair_fraction": 0.14139827179890024,
+    "repair_penalty": 0.7069913589945012,
+    "geometry_hash": "0c336153c025c5f9fd1eb3f837f45c21f7c2b685e19db95e24f9c2efea1d4765",
+    "score_version": "binary_pso_target_transparency_v4",
+    "failed": false,
+    "reused_geometry": false
+  },
+  "geometry": {
+    "top": {
+      "side": "top",
+      "shape": [
+        23,
+        19
+      ],
+      "cell_count": 437,
+      "metal_count": 246,
+      "metal_fraction": 0.562929061784897,
+      "changed_count": 50,
+      "repair_passes": 1,
+      "is_valid": true,
+      "errors": [],
+      "isolated_cell_count": 0,
+      "diagonal_touch_count": 0,
+      "metal_component_count": 1
+    },
+    "bottom": {
+      "side": "bottom",
+      "shape": [
+        30,
+        35
+      ],
+      "cell_count": 1050,
+      "metal_count": 614,
+      "metal_fraction": 0.5847619047619048,
+      "changed_count": 130,
+      "repair_passes": 1,
+      "is_valid": true,
+      "errors": [],
+      "isolated_cell_count": 0,
+      "diagonal_touch_count": 0,
+      "metal_component_count": 1
+    },
+    "total_cell_count": 1487,
+    "variable_count": 1273,
+    "total_metal_count": 860,
+    "combined_metal_fraction": 0.5783456624075319,
+    "transparency_fraction": 0.42165433759246806,
+    "repair_changed_count": 180,
+    "repair_fraction": 0.14139827179890024,
+    "geometry_hash": "0c336153c025c5f9fd1eb3f837f45c21f7c2b685e19db95e24f9c2efea1d4765"
+  },
+  "reused_geometry": false
+}

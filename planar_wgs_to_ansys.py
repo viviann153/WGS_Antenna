@@ -12,7 +12,6 @@ import ansys_config as ansys_cfg
 import base_antenna_config as base_cfg
 from planar_wgs import PlanarWGSDesign
 
-from illegal_and_polygon import repair_mask
 from validator_updated_only import validate_waffle_grid
 
 Point3D = Tuple[float, float, float]
@@ -675,75 +674,6 @@ finally:
             + str(close_exc)
         )
 
-# ---------------------------------------------------------
-# Automatic HFSS simulation and CSV export
-# ---------------------------------------------------------
-
-generated_objects = {generated_object_names!r}
-
-print(
-    "Generated conductor object count:",
-    len(generated_objects)
-)
-
-# Save the candidate geometry before solving.
-oProject.Save()
-
-print("Starting HFSS analysis...")
-
-oDesign.AnalyzeAll()
-
-print("HFSS analysis completed.")
-
-
-# ---------------------------------------------------------
-# Export the existing HFSS reports
-# ---------------------------------------------------------
-
-oReportSetup = oDesign.GetModule(
-    "ReportSetup"
-)
-
-print("Exporting S11 report...")
-
-oReportSetup.ExportToFile(
-    {ansys_cfg.REPORT_NAME!r},
-    {ansys_cfg.EXPORT_CSV!r},
-    False
-)
-
-print("Exporting gain report...")
-
-oReportSetup.ExportToFile(
-    {ansys_cfg.GAIN_REPORT_NAME!r},
-    {ansys_cfg.EXPORT_GAIN_CSV!r},
-    False
-)
-
-print("S11 CSV:")
-print({ansys_cfg.EXPORT_CSV!r})
-
-print("Gain CSV:")
-print({ansys_cfg.EXPORT_GAIN_CSV!r})
-
-
-# ---------------------------------------------------------
-# Write a completion marker
-# ---------------------------------------------------------
-
-with open(
-    {ansys_cfg.DONE_FILE!r},
-    "w"
-) as completion_file:
-    completion_file.write(
-        "HFSS simulation and CSV export completed."
-    )
-
-oProject.Save()
-
-print("Automatic candidate simulation completed.")
-
-oDesktop.QuitApplication()
 '''
 
 def _force_fixed_metal(
@@ -847,8 +777,11 @@ def _prepare_grid_for_export(
     config=base_cfg,
 ) -> np.ndarray:
     """
-    Repair and validate a grid before it is converted into
-    HFSS geometry.
+    Validate the already-repaired grid before exporting it.
+
+    Geometry repair is handled in design_preparation.py.
+    This function must not modify the grid after its
+    metadata and geometry hash have been calculated.
     """
 
     prepared = np.asarray(
@@ -856,138 +789,71 @@ def _prepare_grid_for_export(
         dtype=np.uint8,
     ).copy()
 
+    if prepared.ndim != 2:
+        raise ValueError(
+            f"The {side} grid must be two-dimensional."
+        )
+
+    if not np.all(
+        np.isin(
+            prepared,
+            [0, 1],
+        )
+    ):
+        raise ValueError(
+            f"The {side} grid must contain only 0 and 1."
+        )
+
+    # Reapply required fixed metal. This should not change
+    # anything because design_preparation.py already did it.
     _force_fixed_metal(
         prepared,
         side,
         config,
     )
 
-    before = validate_waffle_grid(
+    validation = validate_waffle_grid(
         prepared.astype(int).tolist(),
         require_single_component=True,
     )
 
     print()
-    print(f"{side.upper()} grid before repair:")
-    print("  Valid:", before["is_valid"])
+    print(
+        f"{side.upper()} export validation:"
+    )
+    print(
+        "  Valid:",
+        validation["is_valid"],
+    )
     print(
         "  Isolated cells:",
-        len(before["isolated_cells"]),
+        len(
+            validation["isolated_cells"]
+        ),
     )
     print(
         "  Diagonal touches:",
-        len(before["diagonal_touches"]),
+        len(
+            validation["diagonal_touches"]
+        ),
     )
     print(
         "  Metal components:",
-        before["num_metal_components"],
+        validation[
+            "num_metal_components"
+        ],
     )
-
-    repair_enabled = bool(
-        getattr(
-            config,
-            "REPAIR_BEFORE_EXPORT",
-            True,
-        )
-    )
-
-    if not repair_enabled:
-        if not before["is_valid"]:
-            raise ValueError(
-                f"The {side} grid is illegal, but "
-                "REPAIR_BEFORE_EXPORT is False. "
-                f"Errors: {before['errors']}"
-            )
-
-        return prepared.astype(bool)
-
-    min_island_area = int(
-        getattr(
-            config,
-            "REPAIR_MIN_ISLAND_AREA",
-            2,
-        )
-    )
-
-    min_lake_area = int(
-        getattr(
-            config,
-            "REPAIR_MIN_LAKE_AREA",
-            1,
-        )
-    )
-
-    max_passes = int(
-        getattr(
-            config,
-            "REPAIR_MAX_PASSES",
-            5,
-        )
-    )
-
-    verbose = bool(
-        getattr(
-            config,
-            "REPAIR_VERBOSE",
-            False,
-        )
-    )
-
-    validation = before
-
-    for repair_pass in range(
-        1,
-        max_passes + 1,
-    ):
-        prepared = repair_mask(
-            prepared,
-            min_island_area=min_island_area,
-            min_lake_area=min_lake_area,
-            verbose=verbose,
-        )
-
-        prepared = np.asarray(
-            prepared,
-            dtype=np.uint8,
-        )
-
-        # Repair is allowed to alter cells, so force the
-        # required feed border and contact areas back on.
-        _force_fixed_metal(
-            prepared,
-            side,
-            config,
-        )
-
-        validation = validate_waffle_grid(
-            prepared.astype(int).tolist(),
-            require_single_component=True,
-        )
-
-        print(
-            f"{side.upper()} repair pass "
-            f"{repair_pass}: "
-            f"valid={validation['is_valid']}, "
-            f"isolated="
-            f"{len(validation['isolated_cells'])}, "
-            f"diagonals="
-            f"{len(validation['diagonal_touches'])}, "
-            f"components="
-            f"{validation['num_metal_components']}"
-        )
-
-        if validation["is_valid"]:
-            break
 
     if not validation["is_valid"]:
         raise ValueError(
-            f"The {side} grid is still illegal after "
-            f"{max_passes} repair passes. "
+            f"The {side} grid reached the HFSS exporter "
+            f"in an invalid state. Repair must occur in "
+            f"design_preparation.py. "
             f"Errors: {validation['errors']}"
         )
 
     print(
-        f"{side.upper()} grid passed final validation."
+        f"{side.upper()} grid passed export validation."
     )
 
     return prepared.astype(bool)

@@ -1,0 +1,58 @@
+{
+  "candidate_id": "g005_p008",
+  "generation": 5,
+  "particle": 8,
+  "optimizer_score": 1000000.0,
+  "stats": {
+    "failed": true,
+    "error": "HFSS exceeded the 3600-second timeout for candidate script:\nc:\\Users\\vivix\\OneDrive\\Documents\\iEDGE\\WGS_Antenna\\candidates\\candidate_g005_p008.py",
+    "band_score": null,
+    "geometry_hash": "a16742b8df9cd8f5c0a62db2d57d30a837dee603f6e28ba31cc1ca34404ea627",
+    "score_version": "binary_pso_target_transparency_v4"
+  },
+  "geometry": {
+    "top": {
+      "side": "top",
+      "shape": [
+        23,
+        19
+      ],
+      "cell_count": 437,
+      "metal_count": 255,
+      "metal_fraction": 0.5835240274599542,
+      "changed_count": 46,
+      "repair_passes": 1,
+      "is_valid": true,
+      "errors": [],
+      "isolated_cell_count": 0,
+      "diagonal_touch_count": 0,
+      "metal_component_count": 1
+    },
+    "bottom": {
+      "side": "bottom",
+      "shape": [
+        30,
+        35
+      ],
+      "cell_count": 1050,
+      "metal_count": 633,
+      "metal_fraction": 0.6028571428571429,
+      "changed_count": 125,
+      "repair_passes": 1,
+      "is_valid": true,
+      "errors": [],
+      "isolated_cell_count": 0,
+      "diagonal_touch_count": 0,
+      "metal_component_count": 1
+    },
+    "total_cell_count": 1487,
+    "variable_count": 1273,
+    "total_metal_count": 888,
+    "combined_metal_fraction": 0.5971755211835911,
+    "transparency_fraction": 0.4028244788164089,
+    "repair_changed_count": 171,
+    "repair_fraction": 0.13432835820895522,
+    "geometry_hash": "a16742b8df9cd8f5c0a62db2d57d30a837dee603f6e28ba31cc1ca34404ea627"
+  },
+  "reused_geometry": false
+}

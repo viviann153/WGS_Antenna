@@ -1,0 +1,49 @@
+{
+  "generation_saved": 0,
+  "optimizer_score": -1.1190522664711546,
+  "score_version": "binary_pso_target_transparency_v1",
+  "geometry": {
+    "top": {
+      "side": "top",
+      "shape": [
+        23,
+        19
+      ],
+      "cell_count": 437,
+      "metal_count": 270,
+      "metal_fraction": 0.6178489702517163,
+      "changed_count": 47,
+      "repair_passes": 2,
+      "is_valid": true,
+      "errors": [],
+      "isolated_cell_count": 0,
+      "diagonal_touch_count": 0,
+      "metal_component_count": 1
+    },
+    "bottom": {
+      "side": "bottom",
+      "shape": [
+        30,
+        35
+      ],
+      "cell_count": 1050,
+      "metal_count": 589,
+      "metal_fraction": 0.560952380952381,
+      "changed_count": 141,
+      "repair_passes": 2,
+      "is_valid": true,
+      "errors": [],
+      "isolated_cell_count": 0,
+      "diagonal_touch_count": 0,
+      "metal_component_count": 1
+    },
+    "total_cell_count": 1487,
+    "variable_count": 1273,
+    "total_metal_count": 859,
+    "combined_metal_fraction": 0.5776731674512441,
+    "transparency_fraction": 0.4223268325487559,
+    "repair_changed_count": 188,
+    "repair_fraction": 0.1476826394344069,
+    "geometry_hash": "59dc700194f27f4bb9a8dd9dd96feb2a363a3237d09a8e673f3103740c42bae4"
+  }
+}
