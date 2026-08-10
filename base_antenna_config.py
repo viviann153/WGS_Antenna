@@ -93,15 +93,6 @@ BOTTOM_DEFAULT_METAL = True
 # Repair checkerboards, islands, and disconnected components before export.
 REPAIR_BEFORE_EXPORT = True
 
-REPAIR_MIN_ISLAND_AREA = 2
-
-# Do not automatically fill normal waffle holes.
-# The repair function fills holes smaller than this value,
-# so 1 means no positive-area hole is removed.
-REPAIR_MIN_LAKE_AREA = 1
-
-REPAIR_MAX_PASSES = 5
-
 REPAIR_VERBOSE= True
 
 
@@ -112,6 +103,79 @@ EXTRA_GENERATED_CLEANUP_PATTERNS = (
     "WGS_DUAL_TEST*",
     "WGS_DUAL_PATTERN*",
 )
+
+# ---------------------------------------------------------
+# Optimization target
+# ---------------------------------------------------------
+
+TARGET_FREQUENCY_GHZ = 2.4
+
+# Half-width around the target frequency.
+# 0.10 means evaluate roughly 2.30–2.50 GHz.
+TARGET_WINDOW_GHZ = 0.10
+
+
+# ---------------------------------------------------------
+# Objective-function weights
+# Must add to 1.0
+# ---------------------------------------------------------
+
+S11_SCORE_WEIGHT = 0.33
+GAIN_SCORE_WEIGHT = 0.28
+ALIGNMENT_SCORE_WEIGHT = 0.17
+TARGET_FREQUENCY_SCORE_WEIGHT = 0.22
+TRANSPARENCY_SCORE_WEIGHT = 0.0
+
+# ---------------------------------------------------------
+# RF component scoring ranges
+# ---------------------------------------------------------
+
+# S11 receives 0 points at -5 dB or worse and
+# 10 points at -20 dB or better.
+S11_BAD_DB = -5.0
+S11_GOOD_DB = -20.0
+
+# Gain receives 0 points at -25 dBi or worse and
+# 10 points at 0 dBi or better.
+GAIN_BAD_DB = -25.0
+GAIN_GOOD_DB = 0.0
+
+# Frequency difference allowed between best S11 and
+# best gain before the alignment score drops sharply.
+ALIGNMENT_TOLERANCE_GHZ = 0.05
+
+# ---------------------------------------------------------
+# Geometry repair penalty
+# ---------------------------------------------------------
+
+REPAIR_PENALTY_SCALE = 5.0
+
+REPAIR_MIN_ISLAND_AREA = 4
+REPAIR_MIN_LAKE_AREA = 2
+REPAIR_MAX_PASSES = 5
+
+
+# ---------------------------------------------------------
+# Binary PSO settings
+# ---------------------------------------------------------
+
+PSO_INERTIA_START = 0.90
+PSO_INERTIA_END = 0.40
+PSO_COGNITIVE = 1.50
+PSO_SOCIAL = 1.50
+PSO_VELOCITY_LIMIT = 4.0
+
+
+# ---------------------------------------------------------
+# HFSS failure handling
+# ---------------------------------------------------------
+
+MAX_HFSS_RETRIES = 1
+FAILED_OPTIMIZER_SCORE = 1.0e6
+
+
+# Change this whenever the scoring formula changes.
+SCORE_VERSION = "binary_pso_target_transparency_v4"
 # -----------------------------------------------------------------------------
 # HFSS object handling
 # -----------------------------------------------------------------------------

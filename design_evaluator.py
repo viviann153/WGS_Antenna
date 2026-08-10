@@ -1,205 +1,292 @@
+"""
+Calculate smooth S11, gain, and frequency-alignment scores
+for one HFSS antenna simulation.
+"""
+
+from __future__ import annotations
+
+import math
+from typing import Sequence, Tuple
+
 import numpy as np
 
-
-TARGET_FREQ_GHZ = 2.4
-
-# Temporary development window around 2.4 GHz.
-# Replace this with the actual limits of the band you are evaluating.
-SEARCH_HALF_WIDTH_GHZ = 0.5
-
-# With frequency in Hz:
-# 1e-17 gives a delta-f score of 0 at a 1 GHz difference.
-DELTA_F_COEFFICIENT = 1e-17
-
-MIN_COMPONENT_SCORE = -10.0
-MAX_COMPONENT_SCORE = 10.0
+import base_antenna_config as base_cfg
 
 
-def _validate_arrays(frequency, values, value_name):
-    frequency = np.asarray(frequency, dtype=float)
-    values = np.asarray(values, dtype=float)
+def _prepare_arrays(
+    frequencies: Sequence[float],
+    values: Sequence[float],
+    *,
+    label: str,
+) -> Tuple[np.ndarray, np.ndarray]:
+    """
+    Convert frequency/value data to finite one-dimensional
+    NumPy arrays.
+    """
 
-    if frequency.ndim != 1 or values.ndim != 1:
-        raise ValueError(f"{value_name} frequency and values must be 1-D arrays.")
+    frequency_array = np.asarray(
+        frequencies,
+        dtype=float,
+    ).reshape(-1)
 
-    if len(frequency) != len(values):
-        raise ValueError(
-            f"{value_name} frequency and value arrays have different lengths."
-        )
-
-    if len(frequency) == 0:
-        raise ValueError(f"{value_name} arrays cannot be empty.")
-
-    if not np.all(np.isfinite(frequency)):
-        raise ValueError(f"{value_name} frequency contains invalid numbers.")
-
-    if not np.all(np.isfinite(values)):
-        raise ValueError(f"{value_name} data contains invalid numbers.")
-
-    return frequency, values
-
-
-def _select_frequency_window(
-    frequency_ghz,
-    values,
-    target_freq_ghz,
-    half_width_ghz,
-    value_name,
-):
-    frequency_ghz, values = _validate_arrays(
-        frequency_ghz,
+    value_array = np.asarray(
         values,
-        value_name,
-    )
+        dtype=float,
+    ).reshape(-1)
 
-    mask = (
-        (frequency_ghz >= target_freq_ghz - half_width_ghz)
-        & (frequency_ghz <= target_freq_ghz + half_width_ghz)
-    )
-
-    if not np.any(mask):
+    if (
+        frequency_array.size
+        != value_array.size
+    ):
         raise ValueError(
-            f"No {value_name} data exists between "
-            f"{target_freq_ghz - half_width_ghz} and "
-            f"{target_freq_ghz + half_width_ghz} GHz."
+            f"{label} frequency and value arrays must "
+            f"have the same length. Received "
+            f"{frequency_array.size} frequencies and "
+            f"{value_array.size} values."
         )
 
-    return frequency_ghz[mask], values[mask]
+    finite_mask = (
+        np.isfinite(frequency_array)
+        & np.isfinite(value_array)
+    )
 
+    frequency_array = (
+        frequency_array[finite_mask]
+    )
 
-def s11_component_score(best_s11_db):
-    """
-    Score_S11 = 10 - 10^4 / x^3
-    where x = abs(best S11 in dB).
-    """
-    x = abs(float(best_s11_db))
+    value_array = (
+        value_array[finite_mask]
+    )
 
-    if x < 1e-12:
-        return MIN_COMPONENT_SCORE
-
-    raw_score = 10.0 - (10.0**4) / (x**3)
-
-    return float(
-        np.clip(
-            raw_score,
-            MIN_COMPONENT_SCORE,
-            MAX_COMPONENT_SCORE,
+    if frequency_array.size == 0:
+        raise ValueError(
+            f"{label} contains no finite data."
         )
+
+    return (
+        frequency_array,
+        value_array,
     )
 
 
-def gain_component_score(best_gain_db):
+def _linear_score(
+    value: float,
+    bad_value: float,
+    good_value: float,
+) -> float:
     """
-    c = 10^(gain_dB / 10)
-    Score_gain = 10 * [1 - (1/c)^3]
+    Return a score from 0 through 10.
+
+    The score is zero at bad_value and ten at good_value.
     """
-    c = 10.0 ** (float(best_gain_db) / 10.0)
 
-    # Prevent division by zero for extremely negative gain values.
-    c = max(c, 1e-12)
-
-    raw_score = 10.0 * (1.0 - (1.0 / c) ** 3)
-
-    return float(
-        np.clip(
-            raw_score,
-            MIN_COMPONENT_SCORE,
-            MAX_COMPONENT_SCORE,
+    if math.isclose(
+        bad_value,
+        good_value,
+    ):
+        raise ValueError(
+            "The good and bad score limits cannot be equal."
         )
+
+    normalized = (
+        value - bad_value
+    ) / (
+        good_value - bad_value
     )
 
-
-def frequency_alignment_score(
-    delta_f_hz,
-    coefficient=DELTA_F_COEFFICIENT,
-):
-    """
-    Score_delta_f = 10 - coefficient * delta_f^2
-    """
-    raw_score = 10.0 - coefficient * float(delta_f_hz) ** 2
-
     return float(
-        np.clip(
-            raw_score,
-            MIN_COMPONENT_SCORE,
-            MAX_COMPONENT_SCORE,
+        10.0
+        * np.clip(
+            normalized,
+            0.0,
+            1.0,
         )
     )
 
 
 def score_design(
+    *,
     s11_frequency_ghz,
     s11_db,
     gain_frequency_ghz,
     gain_db,
-    target_freq_ghz=TARGET_FREQ_GHZ,
-    search_half_width_ghz=SEARCH_HALF_WIDTH_GHZ,
 ):
     """
-    Calculate one band score from S11, gain, and frequency alignment.
+    Score the RF behavior of one design.
 
-    PSO minimizes, so this function returns the negative band score.
+    Returned component scores are all between 0 and 10.
+    The returned optimizer score is negative because the
+    optimizer minimizes.
     """
 
-    s11_frequency_ghz, s11_db = _select_frequency_window(
+    (
+        s11_frequency,
+        s11_values,
+    ) = _prepare_arrays(
         s11_frequency_ghz,
         s11_db,
-        target_freq_ghz,
-        search_half_width_ghz,
-        "S11",
+        label="S11",
     )
 
-    gain_frequency_ghz, gain_db = _select_frequency_window(
+    (
+        gain_frequency,
+        gain_values,
+    ) = _prepare_arrays(
         gain_frequency_ghz,
         gain_db,
-        target_freq_ghz,
-        search_half_width_ghz,
-        "gain",
+        label="Gain",
     )
 
-    best_s11_index = int(np.argmin(s11_db))
-    best_gain_index = int(np.argmax(gain_db))
+    # More-negative S11 is better.
+    best_s11_index = int(
+        np.argmin(s11_values)
+    )
 
-    best_s11_db = float(s11_db[best_s11_index])
+    best_s11_db = float(
+        s11_values[best_s11_index]
+    )
+
     best_s11_frequency_ghz = float(
-        s11_frequency_ghz[best_s11_index]
+        s11_frequency[
+            best_s11_index
+        ]
     )
 
-    best_gain_db = float(gain_db[best_gain_index])
-    best_gain_frequency_ghz = float(
-        gain_frequency_ghz[best_gain_index]
+    # Larger gain is better.
+    best_gain_index = int(
+        np.argmax(gain_values)
     )
+
+    best_gain_db = float(
+        gain_values[best_gain_index]
+    )
+
+    best_gain_frequency_ghz = float(
+        gain_frequency[
+            best_gain_index
+        ]
+    )
+
+        # -----------------------------------------------------
+    # S11 score
+    # -----------------------------------------------------
+
+    s11_bad = float(
+        base_cfg.S11_BAD_DB
+    )
+
+    s11_good = float(
+        base_cfg.S11_GOOD_DB
+    )
+
+    if math.isclose(
+        s11_bad,
+        s11_good,
+    ):
+        raise ValueError(
+            "S11_BAD_DB and S11_GOOD_DB cannot be equal."
+        )
+
+    s11_score = float(
+        10.0
+        * np.clip(
+            (
+                s11_bad
+                - best_s11_db
+            )
+            / (
+                s11_bad
+                - s11_good
+            ),
+            0.0,
+            1.0,
+        )
+    )
+
+    # -----------------------------------------------------
+    # Gain score
+    # -----------------------------------------------------
+
+    gain_score = _linear_score(
+        value=best_gain_db,
+        bad_value=float(
+            base_cfg.GAIN_BAD_DB
+        ),
+        good_value=float(
+            base_cfg.GAIN_GOOD_DB
+        ),
+    )
+
+    # -----------------------------------------------------
+    # S11/gain frequency alignment
+    # -----------------------------------------------------
 
     delta_f_ghz = abs(
-        best_s11_frequency_ghz - best_gain_frequency_ghz
-    )
-    delta_f_hz = delta_f_ghz * 1e9
-
-    s11_score = s11_component_score(best_s11_db)
-    gain_score = gain_component_score(best_gain_db)
-    delta_f_score = frequency_alignment_score(delta_f_hz)
-
-    band_score = (
-        0.4 * s11_score
-        + 0.4 * gain_score
-        + 0.2 * delta_f_score
+        best_s11_frequency_ghz
+        - best_gain_frequency_ghz
     )
 
-    # ParticleSwarmOptimizer treats smaller values as better.
-    optimizer_score = -band_score
+    alignment_tolerance = max(
+        float(
+            base_cfg.ALIGNMENT_TOLERANCE_GHZ
+        ),
+        1.0e-12,
+    )
+
+    delta_f_score = (
+        10.0
+        * math.exp(
+            -(
+                delta_f_ghz
+                / alignment_tolerance
+            ) ** 2
+        )
+    )
+
+    # This RF-only result is retained for diagnostics.
+    # optimization_controller.py adds target frequency,
+    # transparency, and repair penalties afterward.
+    rf_band_score = (
+        0.40 * s11_score
+        + 0.40 * gain_score
+        + 0.20 * delta_f_score
+    )
+
+    optimizer_score = (
+        -rf_band_score
+    )
 
     stats = {
-        "best_s11_db": best_s11_db,
-        "best_s11_frequency_ghz": best_s11_frequency_ghz,
-        "best_gain_db": best_gain_db,
-        "best_gain_frequency_ghz": best_gain_frequency_ghz,
-        "delta_f_ghz": delta_f_ghz,
-        "delta_f_hz": delta_f_hz,
-        "s11_score": s11_score,
-        "gain_score": gain_score,
-        "delta_f_score": delta_f_score,
-        "band_score": float(band_score),
-        "optimizer_score": float(optimizer_score),
+        "best_s11_db": (
+            best_s11_db
+        ),
+        "best_s11_frequency_ghz": (
+            best_s11_frequency_ghz
+        ),
+        "best_gain_db": (
+            best_gain_db
+        ),
+        "best_gain_frequency_ghz": (
+            best_gain_frequency_ghz
+        ),
+        "delta_f_ghz": (
+            delta_f_ghz
+        ),
+        "s11_score": (
+            float(s11_score)
+        ),
+        "gain_score": (
+            float(gain_score)
+        ),
+        "delta_f_score": (
+            float(delta_f_score)
+        ),
+        "band_score": (
+            float(rf_band_score)
+        ),
     }
 
-    return float(optimizer_score), stats
+    return (
+        float(optimizer_score),
+        stats,
+    )
